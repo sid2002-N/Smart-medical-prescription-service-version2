@@ -12,12 +12,11 @@
   --danger: #ba1a1a;
   --white: #fff;
   
-  /* Glassmorphism primitives */
+  /* Refined Glassmorphism variables for bold borders & smooth corners */
   --glass-bg: rgba(255, 255, 255, 0.45);
-  --glass-bg-hover: rgba(255, 255, 255, 0.55);
-  --glass-border: rgba(255, 255, 255, 0.6);
-  --glass-border-focus: rgba(1, 96, 100, 0.35);
-  --glass-shadow: 0 16px 40px rgba(0, 32, 33, 0.05), inset 0 1px 1px 0 rgba(255, 255, 255, 0.7);
+  --glass-bg-hover: rgba(255, 255, 255, 0.58);
+  --glass-border: rgba(255, 255, 255, 0.65);
+  --glass-shadow: 0 16px 40px rgba(0, 32, 33, 0.05), inset 0 1px 1px 0 rgba(255, 255, 255, 0.75);
   --glass-blur: blur(16px) saturate(125%);
 }
 
@@ -27,11 +26,26 @@
 
 html, body {
   margin: 0;
-  /* Beautiful "hands of angel" calming clinical background gradient */
+  /* Calming medical clinical background gradient ("hands of angel") */
   background: linear-gradient(135deg, #e3f2f1 0%, #e0f7fa 45%, #e1f5fe 100%) fixed;
   color: var(--ink);
   font-family: Inter, Arial, sans-serif;
   min-height: 100vh;
+}
+
+/* Ensure clean & standardized top-level sibling spacing inside pages */
+.page > * + * {
+  margin-top: 24px;
+}
+.page > .eyebrow + .title {
+  margin-top: 6px;
+}
+.page > .title + .subtitle {
+  margin-top: 4px;
+}
+.page > .subtitle + .grid,
+.page > .title + .grid {
+  margin-top: 28px;
 }
 
 button, input, select, textarea {
@@ -68,7 +82,7 @@ a {
 .brand-mark {
   width: 42px;
   height: 42px;
-  border-radius: 14px;
+  border-radius: 12px;
   background: linear-gradient(135deg, var(--primary), #3c999d);
   color: white;
   display: grid;
@@ -90,7 +104,7 @@ a {
   background: rgba(255, 255, 255, 0.45);
   backdrop-filter: var(--glass-blur);
   -webkit-backdrop-filter: var(--glass-blur);
-  border-bottom: 1px solid var(--glass-border);
+  border-bottom: 1.5px solid rgba(255, 255, 255, 0.55);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -109,12 +123,11 @@ a {
 .icon-btn {
   width: 44px;
   height: 44px;
-  border: 0;
+  border: 1.5px solid var(--glass-border);
   border-radius: 50%;
   background: rgba(255, 255, 255, 0.5);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
-  border: 1px solid var(--glass-border);
   color: var(--primary);
   display: grid;
   place-items: center;
@@ -195,8 +208,8 @@ a {
 
 .card {
   background: var(--glass-bg);
-  border: 1px solid var(--glass-border);
-  border-radius: 26px;
+  border: 1.5px solid var(--glass-border);
+  border-radius: 24px;
   padding: 24px;
   backdrop-filter: var(--glass-blur);
   -webkit-backdrop-filter: var(--glass-blur);
@@ -212,7 +225,7 @@ a {
 .btn {
   min-height: 46px;
   border: 0;
-  border-radius: 14px;
+  border-radius: 12px;
   padding: 0 20px;
   font-weight: 700;
   display: inline-flex;
@@ -237,7 +250,7 @@ a {
   background: rgba(231, 244, 243, 0.7);
   backdrop-filter: blur(4px);
   -webkit-backdrop-filter: blur(4px);
-  border: 1px solid rgba(255, 255, 255, 0.5);
+  border: 1.5px solid rgba(255, 255, 255, 0.5);
   color: var(--primary);
 }
 
@@ -248,7 +261,7 @@ a {
 
 .btn-outline {
   background: rgba(255, 255, 255, 0.4);
-  border: 1px solid var(--glass-border);
+  border: 1.5px solid var(--glass-border);
   backdrop-filter: blur(6px);
   -webkit-backdrop-filter: blur(6px);
   color: var(--ink);
@@ -268,7 +281,7 @@ a {
   background: rgba(231, 244, 243, 0.75);
   backdrop-filter: blur(4px);
   -webkit-backdrop-filter: blur(4px);
-  border: 1px solid rgba(255, 255, 255, 0.5);
+  border: 1.5px solid rgba(255, 255, 255, 0.5);
   color: var(--primary);
   display: inline-flex;
   align-items: center;
@@ -307,11 +320,11 @@ a {
 
 .input {
   height: 50px;
-  border: 1px solid rgba(255, 255, 255, 0.6);
+  border: 1.5px solid rgba(255, 255, 255, 0.65);
   background: rgba(255, 255, 255, 0.45);
   backdrop-filter: blur(6px);
   -webkit-backdrop-filter: blur(6px);
-  border-radius: 14px;
+  border-radius: 12px;
   padding: 0 15px;
   outline: none;
   width: 100%;
@@ -323,6 +336,7 @@ a {
 .input:focus {
   background: rgba(255, 255, 255, 0.7);
   border-color: var(--primary);
+  border-width: 1.8px;
   box-shadow: 0 0 0 3px rgba(1, 96, 100, 0.15), inset 0 1px 2px rgba(0, 0, 0, 0.01);
 }
 
@@ -362,11 +376,11 @@ a {
 .login-art {
   height: 300px;
   margin-top: 34px;
-  border-radius: 28px;
+  border-radius: 24px;
   background: linear-gradient(135deg, rgba(11, 107, 112, 0.25), rgba(157, 225, 223, 0.45)), url('https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1000&q=80') center/cover;
   position: relative;
   box-shadow: 0 15px 35px rgba(1, 96, 100, 0.15);
-  border: 1px solid rgba(255, 255, 255, 0.4);
+  border: 1.5px solid rgba(255, 255, 255, 0.45);
 }
 
 .update {
@@ -377,9 +391,9 @@ a {
   background: rgba(255, 255, 255, 0.65);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(255, 255, 255, 0.55);
+  border: 1.5px solid rgba(255, 255, 255, 0.55);
   padding: 20px 24px;
-  border-radius: 20px;
+  border-radius: 16px;
   box-shadow: 0 12px 30px rgba(0, 32, 33, 0.08);
 }
 
@@ -391,8 +405,8 @@ a {
 
 .role-card {
   background: rgba(255, 255, 255, 0.35);
-  border: 2px solid rgba(255, 255, 255, 0.55);
-  border-radius: 24px;
+  border: 2px solid rgba(255, 255, 255, 0.6);
+  border-radius: 20px;
   padding: 22px 18px;
   text-align: left;
   min-height: 150px;
@@ -436,12 +450,12 @@ a {
 }
 
 .demo-btn {
-  border: 1px solid rgba(255, 255, 255, 0.6);
+  border: 1.5px solid rgba(255, 255, 255, 0.6);
   background: rgba(255, 255, 255, 0.35);
   backdrop-filter: blur(4px);
   -webkit-backdrop-filter: blur(4px);
   padding: 10px;
-  border-radius: 11px;
+  border-radius: 10px;
   font-size: 12px;
   font-weight: 700;
   transition: background 0.2s, transform 0.2s;
@@ -455,12 +469,12 @@ a {
 .hero-card {
   background: linear-gradient(135deg, rgba(1, 78, 82, 0.85), rgba(33, 131, 136, 0.85));
   color: white;
-  border-radius: 30px;
+  border-radius: 24px;
   padding: 32px;
   min-height: 245px;
   position: relative;
   overflow: hidden;
-  border: 1px solid rgba(255, 255, 255, 0.2);
+  border: 1.5px solid rgba(255, 255, 255, 0.25);
   box-shadow: 0 15px 35px rgba(1, 78, 82, 0.2);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
@@ -520,11 +534,11 @@ a {
 .stat-icon {
   width: 50px;
   height: 50px;
-  border-radius: 16px;
+  border-radius: 12px;
   background: rgba(232, 245, 244, 0.6);
   backdrop-filter: blur(4px);
   -webkit-backdrop-filter: blur(4px);
-  border: 1px solid rgba(255, 255, 255, 0.5);
+  border: 1.5px solid rgba(255, 255, 255, 0.5);
   color: var(--primary);
   display: grid;
   place-items: center;
@@ -539,7 +553,6 @@ a {
 
 .dashboard-grid {
   grid-template-columns: 1.4fr 0.8fr;
-  margin-top: 22px;
 }
 
 .list {
@@ -553,9 +566,9 @@ a {
   align-items: center;
   gap: 14px;
   padding: 15px;
-  border-radius: 18px;
+  border-radius: 16px;
   background: rgba(255, 255, 255, 0.35);
-  border: 1px solid var(--glass-border);
+  border: 1.5px solid var(--glass-border);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
   box-shadow: 0 4px 12px rgba(0, 32, 33, 0.02);
@@ -582,12 +595,12 @@ a {
   left: 50%;
   transform: translateX(-50%);
   height: 68px;
-  border: 1px solid var(--glass-border);
+  border: 1.5px solid var(--glass-border);
   background: rgba(255, 255, 255, 0.55);
   backdrop-filter: var(--glass-blur);
   -webkit-backdrop-filter: var(--glass-blur);
   box-shadow: 0 16px 50px rgba(0, 53, 54, 0.08), inset 0 1px 1px 0 rgba(255, 255, 255, 0.75);
-  border-radius: 23px;
+  border-radius: 24px;
   padding: 7px;
   display: flex;
   gap: 4px;
@@ -617,7 +630,7 @@ a {
 .nav-item.active {
   color: var(--primary);
   background: rgba(230, 244, 243, 0.8);
-  border: 1px solid rgba(255, 255, 255, 0.5);
+  border: 1.5px solid rgba(255, 255, 255, 0.55);
   backdrop-filter: blur(4px);
   -webkit-backdrop-filter: blur(4px);
 }
@@ -636,7 +649,7 @@ a {
   height: 120px;
   background: linear-gradient(135deg, #d8f2ef, #b7dbdf);
   position: relative;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+  border-bottom: 1.5px solid rgba(255, 255, 255, 0.35);
 }
 
 .doctor-avatar {
@@ -707,7 +720,7 @@ a {
 }
 
 .chip {
-  border: 1px solid rgba(255, 255, 255, 0.6);
+  border: 1.5px solid rgba(255, 255, 255, 0.6);
   background: rgba(255, 255, 255, 0.4);
   backdrop-filter: blur(6px);
   -webkit-backdrop-filter: blur(6px);
@@ -741,14 +754,14 @@ a {
 .profile-big-avatar {
   width: 140px;
   height: 140px;
-  border-radius: 38px;
+  border-radius: 24px;
   background: linear-gradient(145deg, #7cc2bf, #025c60);
   display: grid;
   place-items: center;
   color: white;
   font: 800 40px Manrope;
   box-shadow: 0 10px 25px rgba(1, 96, 100, 0.2);
-  border: 4px solid rgba(255, 255, 255, 0.5);
+  border: 4px solid rgba(255, 255, 255, 0.55);
 }
 
 .profile-columns {
@@ -791,9 +804,9 @@ a {
 
 .timeline-line:after {
   content: '';
-  width: 2px;
+  width: 3px;
   flex: 1;
-  background: rgba(220, 228, 228, 0.7);
+  background: rgba(220, 228, 228, 0.85);
 }
 
 .timeline-step:last-child .timeline-line:after {
@@ -804,7 +817,7 @@ a {
   background: rgba(240, 248, 247, 0.5);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
-  border: 1px solid rgba(255, 255, 255, 0.5);
+  border: 1.5px solid rgba(255, 255, 255, 0.55);
 }
 
 .chat {
@@ -818,7 +831,7 @@ a {
 
 .bubble {
   padding: 13px 15px;
-  border-radius: 17px;
+  border-radius: 16px;
   max-width: 88%;
   line-height: 1.5;
   font-size: 14px;
@@ -826,7 +839,7 @@ a {
 
 .bubble.ai {
   background: rgba(255, 255, 255, 0.65);
-  border: 1px solid rgba(255, 255, 255, 0.75);
+  border: 1.5px solid rgba(255, 255, 255, 0.75);
   backdrop-filter: blur(4px);
   -webkit-backdrop-filter: blur(4px);
   align-self: flex-start;
@@ -859,11 +872,11 @@ a {
 }
 
 .appt {
-  border: 1px solid rgba(255, 255, 255, 0.55);
+  border: 1.5px solid rgba(255, 255, 255, 0.6);
   background: rgba(255, 255, 255, 0.35);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
-  border-radius: 18px;
+  border-radius: 16px;
   padding: 16px;
   display: grid;
   grid-template-columns: 65px 1fr;
@@ -879,6 +892,7 @@ a {
 .appt.active {
   background: rgba(232, 245, 244, 0.5);
   border-color: #5fa9a5;
+  border-width: 2px;
   box-shadow: 0 6px 16px rgba(1, 96, 100, 0.05);
 }
 
@@ -898,11 +912,11 @@ a {
 }
 
 .med-card {
-  border: 1px solid rgba(255, 255, 255, 0.6);
+  border: 1.5px solid rgba(255, 255, 255, 0.6);
   background: rgba(255, 255, 255, 0.25);
   backdrop-filter: blur(6px);
   -webkit-backdrop-filter: blur(6px);
-  border-radius: 20px;
+  border-radius: 16px;
   padding: 18px;
   margin-top: 14px;
 }
@@ -937,7 +951,7 @@ a {
 
 .table td {
   padding: 14px 12px;
-  border-top: 1px solid rgba(255, 255, 255, 0.35);
+  border-top: 1.5px solid rgba(255, 255, 255, 0.4);
   font-size: 13px;
   color: #1a2a2b;
 }
@@ -982,7 +996,7 @@ a {
   display: flex;
   gap: 14px;
   padding: 17px 0;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+  border-bottom: 1.5px solid rgba(255, 255, 255, 0.4);
 }
 
 .notice .stat-icon {
@@ -1018,7 +1032,7 @@ a {
   .profile-big-avatar {
     width: 100px;
     height: 100px;
-    border-radius: 30px;
+    border-radius: 20px;
   }
   .topbar {
     padding: 0 20px;
