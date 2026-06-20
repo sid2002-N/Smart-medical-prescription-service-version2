@@ -1,0 +1,1 @@
+import {NextResponse} from "next/server";import {prisma} from "@/lib/prisma";export async function GET(_:Request,{params}:{params:Promise<{id:string}>}){const doctor=await prisma.doctor.findUnique({where:{id:(await params).id},include:{user:{select:{fullName:true,avatarUrl:true}}}});return doctor?NextResponse.json(doctor):NextResponse.json({error:"Not found"},{status:404})}

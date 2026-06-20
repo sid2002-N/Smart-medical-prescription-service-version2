@@ -1,0 +1,1 @@
+import {NextResponse} from "next/server";import {getSession} from "@/lib/auth";import {prisma} from "@/lib/prisma";export async function PATCH(){const s=await getSession();if(!s)return NextResponse.json({error:"Unauthorized"},{status:401});await prisma.notification.updateMany({where:{userId:s.sub},data:{isRead:true}});return NextResponse.json({ok:true})}

@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Find Your Specialist</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-secondary": "#ffffff",
+                      "inverse-primary": "#8ad3d7",
+                      "tertiary-fixed": "#cee5ff",
+                      "on-background": "#191c1d",
+                      "on-tertiary": "#ffffff",
+                      "outline-variant": "#bdc9ca",
+                      "surface-container": "#eceeef",
+                      "on-tertiary-container": "#ecf4ff",
+                      "on-secondary-fixed": "#001f24",
+                      "on-primary-container": "#cafcff",
+                      "error-container": "#ffdad6",
+                      "tertiary": "#005b8e",
+                      "on-secondary-fixed-variant": "#004e59",
+                      "inverse-surface": "#2e3132",
+                      "secondary-fixed-dim": "#55d7ed",
+                      "tertiary-fixed-dim": "#96ccff",
+                      "surface-tint": "#14696d",
+                      "surface-container-lowest": "#ffffff",
+                      "primary-container": "#2c797d",
+                      "primary": "#016064",
+                      "on-surface": "#191c1d",
+                      "error": "#ba1a1a",
+                      "on-error": "#ffffff",
+                      "surface-dim": "#d8dadb",
+                      "on-primary": "#ffffff",
+                      "surface-container-low": "#f2f4f5",
+                      "on-secondary-container": "#006774",
+                      "surface-container-high": "#e6e8e9",
+                      "on-primary-fixed-variant": "#004f53",
+                      "background": "#f8fafb",
+                      "on-surface-variant": "#3e494a",
+                      "surface-variant": "#e1e3e4",
+                      "secondary": "#006876",
+                      "on-primary-fixed": "#002021",
+                      "secondary-fixed": "#9eefff",
+                      "primary-fixed": "#a6eff3",
+                      "on-error-container": "#93000a",
+                      "tertiary-container": "#0074b3",
+                      "inverse-on-surface": "#eff1f2",
+                      "secondary-container": "#69e8fe",
+                      "surface-container-highest": "#e1e3e4",
+                      "surface-bright": "#f8fafb",
+                      "surface": "#f8fafb",
+                      "primary-fixed-dim": "#8ad3d7",
+                      "on-tertiary-fixed": "#001d32",
+                      "outline": "#6e797a",
+                      "on-tertiary-fixed-variant": "#004a75"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "fontFamily": {
+                      "headline": ["Manrope"],
+                      "body": ["Inter"],
+                      "label": ["Inter"]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopAppBar -->
+<header class="bg-[#f8fafb]/80 dark:bg-[#191c1d]/80 backdrop-blur-md flex justify-between items-center px-6 py-4 w-full fixed top-0 z-50">
+<div class="flex items-center gap-4">
+<button class="transition-opacity duration-200 active:opacity-70 hover:bg-[#eceeef]/50 dark:hover:bg-[#191c1d]/50 p-2 rounded-full">
+<span class="material-symbols-outlined text-[#016064] dark:text-[#2c797d]">menu</span>
+</button>
+<h1 class="font-['Manrope'] font-bold text-lg tracking-tight text-[#016064] dark:text-[#2c797d]">Specialists</h1>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-primary-container">
+<img alt="User avatar" data-alt="Close up portrait of a professional man with a friendly expression in a brightly lit modern office setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrqCsdo-c5U5HRETkdV1A6-t02lpI5RRjxzcE46mhiJRSe_1M_E5BHR4XgQJpGwiFYBFO1AhABNjEoGdpeIE7Y7AfcwfIAfljwVX1fxFLKa9Ibnh5fABtvnesFprvc1xEuNgXL-ezTddOkoPHk1fxocFKe8LSmVvxMPqn6PZu4G6E2Zksc63e9WfLrfkG9srRwApa47tpMHvqJIHg9DNfVoLl_R5v1MSvpcDq8TFpXCSrzSbqnp1pcWbBB5BqYdiOA_t3nMG6IIPk"/>
+</div>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-5xl mx-auto">
+<!-- Search Section -->
+<section class="mb-10">
+<div class="relative group">
+<div class="absolute inset-y-0 left-4 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-outline">search</span>
+</div>
+<input class="w-full bg-surface-container-highest border-none rounded-xl py-4 pl-12 pr-4 text-on-surface focus:ring-1 focus:ring-primary focus:bg-surface-container-lowest transition-all duration-300 placeholder:text-outline" placeholder="Search by name, specialty, or clinic..." type="text"/>
+</div>
+</section>
+<!-- Category Filters -->
+<section class="mb-10">
+<h2 class="font-headline font-bold text-on-surface-variant text-sm uppercase tracking-widest mb-4">Categories</h2>
+<div class="flex gap-3 overflow-x-auto hide-scrollbar pb-2">
+<button class="bg-[#016064] text-on-primary px-6 py-2 rounded-full text-sm font-semibold whitespace-nowrap shadow-md">All Specialists</button>
+<button class="bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container-high px-6 py-2 rounded-full text-sm font-semibold whitespace-nowrap transition-colors">Cardiology</button>
+<button class="bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container-high px-6 py-2 rounded-full text-sm font-semibold whitespace-nowrap transition-colors">Dermatology</button>
+<button class="bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container-high px-6 py-2 rounded-full text-sm font-semibold whitespace-nowrap transition-colors">Neurology</button>
+<button class="bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container-high px-6 py-2 rounded-full text-sm font-semibold whitespace-nowrap transition-colors">Pediatrics</button>
+<button class="bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container-high px-6 py-2 rounded-full text-sm font-semibold whitespace-nowrap transition-colors">Orthopedics</button>
+</div>
+</section>
+<!-- Specialist Grid (Asymmetric Bento Style) -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Specialist Card 1 (Large Featured) -->
+<div class="lg:col-span-2 bg-surface-container-lowest rounded-[1.5rem] p-6 flex flex-col md:flex-row gap-6 group">
+<div class="w-full md:w-1/3 aspect-square rounded-2xl overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Professional male doctor in white coat with stethoscope, smiling in a clean modern clinic environment with soft daylight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDA1apq1Zw9IneQSK9r2v-b_0MX8TqArlWYdKJGmEfGTwXqVoDdGRa-P0AZCnZr01xJKxbOUXIxS4_mQp3hnvEUJC-TdErbUv7Hm4W_Q8lKmsKAR_W6II1vr0o12WSwDSvLFOD90-0wI9hxpKaNIp40QfR0EKAAMYAaJQQSMS2oKvrCLFBdV1z17_vGYJtP0AFrqlXJV3TJUiCWD6OPsWeqfU6lExyTLf-nDzs9B60zbdQs-ncVyPAyPXJuLCLyOcHbx2Ik_s-mbQI"/>
+</div>
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start mb-2">
+<span class="bg-tertiary-fixed text-on-tertiary-fixed px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">Top Rated</span>
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-sm font-bold">4.9</span>
+</div>
+</div>
+<h3 class="font-headline text-2xl font-extrabold text-on-surface mb-1">Dr. Julianne Moore</h3>
+<p class="text-primary font-medium mb-4">Senior Cardiologist • 12 yrs exp.</p>
+<p class="text-on-surface-variant text-sm line-clamp-2 mb-4 leading-relaxed">Specializing in non-invasive cardiology and preventive heart care with over 500 successful procedures this year.</p>
+</div>
+<div class="flex items-center justify-between mt-auto">
+<div>
+<p class="text-outline text-xs uppercase font-bold tracking-tighter">Consultation</p>
+<p class="text-xl font-extrabold text-on-surface">$120</p>
+</div>
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary px-8 py-3 rounded-xl font-bold hover:shadow-lg transition-all active:scale-95">Book Now</button>
+</div>
+</div>
+</div>
+<!-- Specialist Card 2 -->
+<div class="bg-surface-container-lowest rounded-[1.5rem] p-6 flex flex-col group">
+<div class="flex gap-4 mb-6">
+<div class="w-16 h-16 rounded-2xl overflow-hidden shrink-0">
+<img class="w-full h-full object-cover" data-alt="Female doctor in professional attire, looking confident and approachable, soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqpqLrW-77gIQiqgVoVsP4X-wDaJbJSlnNTw5LSd5J5Yemjav-JoQgya7-CJMCr03amtN1XN4vag9_dUC199OAY7WSZTUM4pJj4cH02I8oXVmTMOQ10E80XWIAVZUU1rY8U4-FprGqreos86SveXfe-yv5wgRA3QkY0iG2BFqLvkGIya6Z_ba0du5GmQC0NkOA9HkUW2IhHByjcYhnXL16qmwIN4TFcoVcC-TZ2H-zlcvvIh1PLeaPDvrbKircNddNRm4i35FFBmk"/>
+</div>
+<div>
+<h3 class="font-headline font-bold text-lg text-on-surface">Dr. Sarah Chen</h3>
+<p class="text-primary text-xs font-semibold">Dermatology Specialist</p>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-[12px] text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs font-bold">4.8 (1.2k reviews)</span>
+</div>
+</div>
+</div>
+<div class="space-y-3 mb-6 flex-1">
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span class="text-xs font-medium">Available Today</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">payments</span>
+<span class="text-xs font-medium">$95 per session</span>
+</div>
+</div>
+<button class="w-full border border-outline-variant text-primary font-bold py-3 rounded-xl hover:bg-surface-container-low transition-colors">View Profile</button>
+</div>
+<!-- Specialist Card 3 -->
+<div class="bg-surface-container-lowest rounded-[1.5rem] p-6 flex flex-col group">
+<div class="flex gap-4 mb-6">
+<div class="w-16 h-16 rounded-2xl overflow-hidden shrink-0">
+<img class="w-full h-full object-cover" data-alt="Male medical professional in scrubs, friendly gaze, clean background with subtle medical equipment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZRCkjXLSiXDSatysi3-Ud-IdFbVlwyfhPA7vXPaWXygUTb3fKYr2sKw-TvwdfBFdcHzFb3bphAzZzldy_BggY4AQgkgS4qwcVVvegsT9t90lmj8fCRqPQfqfGHSvxPMe-JVN5j1IlMp4V-P0gOXFyjkTXx6XdF_QJ6fembP7-nulgFRsyIAqi6bs-AUdsnm9lzZYP2btdjvs8Ebv6ioYFtwdnhtk1EsLaYogoa9TyPoaRqFsEyVldBOjw3G3H9GHkpKQca2xvSag"/>
+</div>
+<div>
+<h3 class="font-headline font-bold text-lg text-on-surface">Dr. Marcus Thorne</h3>
+<p class="text-primary text-xs font-semibold">Neurology • 8 yrs exp.</p>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-[12px] text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs font-bold">4.7 (840 reviews)</span>
+</div>
+</div>
+</div>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="bg-surface-container text-on-surface-variant px-2 py-1 rounded text-[10px] font-bold">Headaches</span>
+<span class="bg-surface-container text-on-surface-variant px-2 py-1 rounded text-[10px] font-bold">Epilepsy</span>
+<span class="bg-surface-container text-on-surface-variant px-2 py-1 rounded text-[10px] font-bold">Sleep Disorders</span>
+</div>
+<div class="flex items-center justify-between mt-auto">
+<p class="text-lg font-extrabold text-on-surface">$150</p>
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary px-6 py-2 rounded-xl font-bold">Book</button>
+</div>
+</div>
+<!-- Specialist Card 4 -->
+<div class="lg:col-span-2 bg-surface-container-low border border-outline-variant/10 rounded-[1.5rem] p-6 flex items-center gap-8 relative overflow-hidden">
+<div class="absolute -right-12 -top-12 w-48 h-48 bg-primary/5 rounded-full blur-3xl"></div>
+<div class="hidden md:block w-32 h-32 rounded-3xl overflow-hidden shrink-0 shadow-xl border-4 border-surface-container-lowest">
+<img class="w-full h-full object-cover" data-alt="Professional female physician with a gentle smile, bright airy clinic background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9tob0FzBiqjo-xZhx55w8hjiXTqm6nEqY6fesBTvL0nKwXuKOAxheUNzXE5G4XLztLtScAge-76Vk5BH0drnP58UflbU_qj1EFwAoZcGdWLp0_TNcwfmubHHqxPtDLjeXuYulWO2PQfSedZn77wIJaeEeFQl6Bdt8aM2cAgdecoaa8yI6U3VHxC_EHKUrNzVi8yHDUjfcUlPbgRTNSXLBebInopUKHZZqWvcDU6ae-Wh9RVOrnPkSGm23Mh7RYS0U0M6Dvj7S-_k"/>
+</div>
+<div class="flex-1 relative z-10">
+<div class="flex items-center gap-2 mb-2">
+<span class="text-xs font-bold text-secondary uppercase tracking-widest">Featured Surgeon</span>
+</div>
+<h3 class="font-headline text-xl font-bold text-on-surface">Dr. Elena Rodriguez</h3>
+<p class="text-on-surface-variant text-sm mb-4">Specialist in Orthopedic Surgery &amp; Rehabilitation</p>
+<div class="flex gap-4">
+<div class="text-center">
+<p class="text-[10px] font-bold text-outline uppercase">Rating</p>
+<p class="font-bold text-primary">5.0</p>
+</div>
+<div class="w-px h-8 bg-outline-variant/30"></div>
+<div class="text-center">
+<p class="text-[10px] font-bold text-outline uppercase">Exp.</p>
+<p class="font-bold text-primary">15Y</p>
+</div>
+<div class="w-px h-8 bg-outline-variant/30"></div>
+<div class="text-center">
+<p class="text-[10px] font-bold text-outline uppercase">Patient</p>
+<p class="font-bold text-primary">2K+</p>
+</div>
+</div>
+</div>
+<div class="shrink-0 flex flex-col gap-2">
+<button class="bg-surface-container-lowest text-primary font-bold px-6 py-3 rounded-xl border border-outline-variant/20 shadow-sm">View Dr.</button>
+</div>
+</div>
+<!-- Specialist Card 5 -->
+<div class="bg-surface-container-lowest rounded-[1.5rem] p-6 flex flex-col group border border-transparent hover:border-primary/20 transition-all">
+<div class="w-full h-32 rounded-xl overflow-hidden mb-4">
+<img class="w-full h-full object-cover" data-alt="Close up portrait of a male doctor in a modern pediatric ward, playful and soft colorful background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXQt0CMoRBXQe8QL63GBr9AcgvFwObr-8BSJQssxeWI88_E9ym0yo2_ZykUStJxp4PpxpbSFtYxMw_do9aR7kmXuhi_O9MA1ABoWGXDY-x56YRzIC3OYdVuoZHsWjb4zifwmzAnfLKSB3rQFkpfhBfQbiUe_fV0UTzQTxhfPJ4VDV6-AlvgEVJm91BiBllF3cw0rnPMe81_vF6K5uSqsQNTQXJ35D1SB1r5vJbJptkPlFApZ3CkmuAtb7ZEAti7_FT60pyCc3JgPE"/>
+</div>
+<h3 class="font-headline font-bold text-lg text-on-surface">Dr. Kevin O'Shea</h3>
+<p class="text-primary text-xs font-semibold mb-4">Pediatrics specialist</p>
+<div class="flex items-center justify-between mb-4">
+<div class="flex -space-x-2">
+<div class="w-6 h-6 rounded-full border-2 border-white bg-surface-container"></div>
+<div class="w-6 h-6 rounded-full border-2 border-white bg-surface-container-high"></div>
+<div class="w-6 h-6 rounded-full border-2 border-white bg-primary-fixed flex items-center justify-center text-[8px] font-bold">+12</div>
+</div>
+<span class="text-[10px] font-bold text-outline uppercase">Available Tomorrow</span>
+</div>
+<button class="w-full bg-surface-container-low text-on-surface-variant font-bold py-3 rounded-xl group-hover:bg-primary group-hover:text-on-primary transition-all">Book Appointment</button>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-3 pb-safe bg-[#f8fafb]/80 dark:bg-[#191c1d]/80 backdrop-blur-xl rounded-t-[1.5rem] shadow-[0px_-10px_30px_rgba(0,32,33,0.04)]">
+<a class="flex flex-col items-center justify-center text-[#40494a] dark:text-[#8e9192] px-4 py-1 hover:bg-[#eceeef] dark:hover:bg-[#2e3132] transition-transform duration-150 ease-out scale-95" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-['Inter'] text-[11px] font-semibold tracking-wide">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#016064]/10 dark:bg-[#2c797d]/20 text-[#016064] dark:text-[#2c797d] rounded-2xl px-4 py-1 transition-transform duration-150 ease-out scale-95" href="#">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+<span class="font-['Inter'] text-[11px] font-semibold tracking-wide">Search</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#40494a] dark:text-[#8e9192] px-4 py-1 hover:bg-[#eceeef] dark:hover:bg-[#2e3132] transition-transform duration-150 ease-out scale-95" href="#">
+<span class="material-symbols-outlined" data-icon="calendar_today">calendar_today</span>
+<span class="font-['Inter'] text-[11px] font-semibold tracking-wide">Appointments</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#40494a] dark:text-[#8e9192] px-4 py-1 hover:bg-[#eceeef] dark:hover:bg-[#2e3132] transition-transform duration-150 ease-out scale-95" href="#">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+<span class="font-['Inter'] text-[11px] font-semibold tracking-wide">Inbox</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#40494a] dark:text-[#8e9192] px-4 py-1 hover:bg-[#eceeef] dark:hover:bg-[#2e3132] transition-transform duration-150 ease-out scale-95" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-['Inter'] text-[11px] font-semibold tracking-wide">Profile</span>
+</a>
+</nav>
+</body></html>

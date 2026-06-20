@@ -1,0 +1,68 @@
+# ─── Dependencies ───────────────────────────────────────────
+node_modules/
+.pnp
+.pnp.js
+.yarn/install-state.gz
+
+# ─── Next.js build output ───────────────────────────────────
+.next/
+out/
+build/
+
+# ─── Environment variables ───────────────────────────────────
+# Never commit secrets — copy .env.example and fill in locally
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ─── Database ────────────────────────────────────────────────
+prisma/dev.db
+prisma/dev.db-journal
+prisma/dev.db-shm
+prisma/dev.db-wal
+prisma/*.db
+prisma/*.db-*
+*.sqlite
+*.sqlite-journal
+
+# ─── Logs ────────────────────────────────────────────────────
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ─── OS / Editor ─────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ─── TypeScript ──────────────────────────────────────────────
+*.tsbuildinfo
+next-env.d.ts
+
+# ─── Testing ─────────────────────────────────────────────────
+coverage/
+.nyc_output/
+
+# ─── Misc build / cache ──────────────────────────────────────
+.cache/
+.turbo/
+dist/
+tmp/
+
+# ─── Prisma leftovers ────────────────────────────────────────
+lib/prisma.eager.txt
+lib/prisma.original.txt
+tsconfig.original.json
+app/api/auth/login/route.local.txt
+app/api/auth/login/route.prisma.txt

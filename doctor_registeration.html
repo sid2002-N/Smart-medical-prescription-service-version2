@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Doctor Registration | Healthcare Ecosystem</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-fixed-dim": "#96ccff",
+                    "on-secondary-container": "#006774",
+                    "on-tertiary-fixed": "#001d32",
+                    "on-surface": "#191c1d",
+                    "inverse-on-surface": "#eff1f2",
+                    "surface-container-highest": "#e1e3e4",
+                    "tertiary-container": "#0074b3",
+                    "on-secondary-fixed": "#001f24",
+                    "on-primary": "#ffffff",
+                    "surface-dim": "#d8dadb",
+                    "surface-bright": "#f8fafb",
+                    "on-background": "#191c1d",
+                    "surface-container-low": "#f2f4f5",
+                    "on-surface-variant": "#3e494a",
+                    "on-secondary-fixed-variant": "#004e59",
+                    "on-primary-container": "#cafcff",
+                    "surface-container-high": "#e6e8e9",
+                    "surface-tint": "#14696d",
+                    "secondary-container": "#69e8fe",
+                    "tertiary": "#005b8e",
+                    "primary-fixed": "#a6eff3",
+                    "surface-variant": "#e1e3e4",
+                    "primary-container": "#2c797d",
+                    "on-secondary": "#ffffff",
+                    "on-primary-fixed-variant": "#004f53",
+                    "on-tertiary-container": "#ecf4ff",
+                    "inverse-primary": "#8ad3d7",
+                    "primary-fixed-dim": "#8ad3d7",
+                    "on-tertiary-fixed-variant": "#004a75",
+                    "error": "#ba1a1a",
+                    "secondary": "#006876",
+                    "error-container": "#ffdad6",
+                    "surface": "#f8fafb",
+                    "secondary-fixed": "#9eefff",
+                    "inverse-surface": "#2e3132",
+                    "primary": "#016064",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-fixed": "#cee5ff",
+                    "on-tertiary": "#ffffff",
+                    "background": "#f8fafb",
+                    "outline-variant": "#bdc9ca",
+                    "on-primary-fixed": "#002021",
+                    "outline": "#6e797a",
+                    "on-error-container": "#93000a",
+                    "surface-container": "#eceeef",
+                    "on-error": "#ffffff",
+                    "secondary-fixed-dim": "#55d7ed"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .tonal-layering {
+            background-color: var(--tw-bg-opacity);
+        }
+        .no-border {
+            border: none !important;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafb;
+            color: #191c1d;
+        }
+        h1, h2, h3 {
+            font-family: 'Manrope', sans-serif;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface antialiased pb-24">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-[0px_20px_40px_rgba(0,32,33,0.06)]">
+<div class="flex items-center px-6 py-4 w-full max-w-7xl mx-auto">
+<button class="mr-4 p-2 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full transition-colors scale-95 active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-teal-700 dark:text-teal-400">arrow_back</span>
+</button>
+<h1 class="font-['Manrope'] font-extrabold text-teal-800 dark:text-teal-300 text-lg tracking-tight">Healthcare Ecosystem</h1>
+</div>
+</header>
+<main class="mt-24 px-6 max-w-3xl mx-auto">
+<!-- Progress Indicator -->
+<div class="mb-10">
+<div class="flex items-center justify-between mb-4">
+<span class="font-headline font-bold text-teal-700 text-sm tracking-widest uppercase">Professional Verification</span>
+<span class="font-label font-medium text-slate-500 text-sm">Step 2 of 3</span>
+</div>
+<div class="h-2 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="h-full w-[66%] bg-gradient-to-r from-primary to-primary-container rounded-full"></div>
+</div>
+</div>
+<!-- Form Section -->
+<div class="space-y-8">
+<div class="text-center mb-12">
+<h2 class="text-3xl font-headline font-extrabold text-on-surface mb-3">Credential Verification</h2>
+<p class="text-on-surface-variant text-lg">Provide your clinical credentials to join our verified medical network.</p>
+</div>
+<!-- Main Form Card -->
+<div class="bg-surface-container-lowest rounded-[2rem] p-8 md:p-12 shadow-[0px_20px_40px_rgba(0,32,33,0.04)]">
+<form class="space-y-10">
+<!-- Medical License Section -->
+<div class="space-y-4">
+<label class="block font-headline font-bold text-on-surface text-lg">Medical License Details</label>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<span class="text-sm font-label font-medium text-on-surface-variant">License Number</span>
+<input class="w-full bg-surface-container-highest border-none rounded-xl px-4 py-4 focus:ring-2 focus:ring-primary/20 focus:bg-surface-container-lowest transition-all" placeholder="MD-123456789" type="text"/>
+</div>
+<div class="space-y-2">
+<span class="text-sm font-label font-medium text-on-surface-variant">License Document (PDF/JPG)</span>
+<label class="flex items-center justify-center w-full px-4 py-4 bg-surface-container-low border-2 border-dashed border-outline-variant/30 rounded-xl cursor-pointer hover:bg-surface-container transition-all">
+<span class="material-symbols-outlined text-primary mr-2">upload_file</span>
+<span class="text-sm text-on-surface-variant font-medium">Upload Certificate</span>
+<input class="hidden" type="file"/>
+</label>
+</div>
+</div>
+</div>
+<!-- Clinical Affiliation -->
+<div class="space-y-4 pt-4">
+<label class="block font-headline font-bold text-on-surface text-lg">Clinical Affiliation</label>
+<div class="space-y-2">
+<span class="text-sm font-label font-medium text-on-surface-variant">Primary Hospital or Clinic</span>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline">apartment</span>
+<input class="w-full bg-surface-container-highest border-none rounded-xl pl-12 pr-4 py-4 focus:ring-2 focus:ring-primary/20 focus:bg-surface-container-lowest transition-all" placeholder="Central General Hospital" type="text"/>
+</div>
+</div>
+</div>
+<!-- Professional Experience Bento -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-4">
+<div class="space-y-4">
+<label class="block font-headline font-bold text-on-surface text-lg">Years of Experience</label>
+<div class="flex items-center space-x-4">
+<div class="bg-tertiary-fixed text-on-tertiary-fixed w-16 h-16 flex items-center justify-center rounded-2xl font-headline font-bold text-xl">10+</div>
+<input class="flex-1 accent-primary" max="50" min="1" type="range" value="10"/>
+</div>
+</div>
+<div class="space-y-4">
+<label class="block font-headline font-bold text-on-surface text-lg">Specialties</label>
+<div class="flex flex-wrap gap-2">
+<span class="px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm font-medium">Cardiology</span>
+<span class="px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm font-medium">Internal Medicine</span>
+<button class="px-4 py-2 bg-surface-container-high text-primary rounded-full text-sm font-bold flex items-center">
+<span class="material-symbols-outlined text-sm mr-1">add</span> Add
+                                </button>
+</div>
+</div>
+</div>
+<!-- Professional Summary -->
+<div class="space-y-4 pt-4">
+<label class="block font-headline font-bold text-on-surface text-lg">Professional Summary &amp; CV</label>
+<textarea class="w-full bg-surface-container-highest border-none rounded-xl px-4 py-4 focus:ring-2 focus:ring-primary/20 focus:bg-surface-container-lowest transition-all" placeholder="Tell us about your medical background, research interests, and patient philosophy..." rows="4"></textarea>
+<div class="p-6 bg-surface-container-low rounded-2xl flex flex-col md:flex-row items-center justify-between gap-4">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-white rounded-xl flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-primary">description</span>
+</div>
+<div>
+<p class="font-headline font-bold text-on-surface">Curriculum Vitae (CV)</p>
+<p class="text-xs text-on-surface-variant">PDF, DOCX up to 10MB</p>
+</div>
+</div>
+<button class="w-full md:w-auto px-6 py-3 bg-white text-primary border border-outline-variant/30 font-bold rounded-xl hover:bg-surface-container-high transition-all" type="button">
+                                Select File
+                            </button>
+</div>
+</div>
+<!-- Submit Actions -->
+<div class="pt-8 flex flex-col md:flex-row gap-4">
+<button class="flex-1 py-4 border border-outline/20 text-primary font-bold rounded-2xl hover:bg-surface-container-high transition-all" type="button">
+                            Save as Draft
+                        </button>
+<button class="flex-[2] py-4 bg-gradient-to-br from-primary to-primary-container text-on-primary font-bold rounded-2xl shadow-lg shadow-primary/20 active:scale-[0.98] transition-all" type="submit">
+                            Continue to Final Step
+                        </button>
+</div>
+</form>
+</div>
+</div>
+<!-- Trust Indicator -->
+<div class="mt-12 flex items-center justify-center gap-8 opacity-60">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">verified_user</span>
+<span class="text-xs font-medium uppercase tracking-widest">HIPAA Compliant</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">lock</span>
+<span class="text-xs font-medium uppercase tracking-widest">Secure Encryption</span>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-4 pt-2 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl rounded-t-[1.5rem] shadow-[0_-10px_30px_rgba(0,0,0,0.03)]">
+<a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 px-5 py-2 hover:text-teal-600 dark:hover:text-teal-300 transition-all tap-highlight-none active:scale-95" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-['Inter'] font-medium text-[11px] leading-tight">Patient</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-teal-50 dark:bg-teal-900/30 text-teal-800 dark:text-teal-200 rounded-2xl px-5 py-2 hover:text-teal-600 dark:hover:text-teal-300 transition-all tap-highlight-none active:scale-95" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">medical_services</span>
+<span class="font-['Inter'] font-medium text-[11px] leading-tight">Doctor</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 px-5 py-2 hover:text-teal-600 dark:hover:text-teal-300 transition-all tap-highlight-none active:scale-95" href="#">
+<span class="material-symbols-outlined">local_pharmacy</span>
+<span class="font-['Inter'] font-medium text-[11px] leading-tight">Pharmacy</span>
+</a>
+</nav>
+</body></html>

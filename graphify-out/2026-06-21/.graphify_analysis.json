@@ -1,0 +1,354 @@
+{
+  "communities": {
+    "0": [
+      "app_page",
+      "app_page_page",
+      "components_clinical",
+      "components_clinical_appointmentdetail",
+      "components_clinical_builder",
+      "components_core",
+      "components_core_brand",
+      "components_core_doctors",
+      "components_core_inventory",
+      "components_core_meds",
+      "components_core_role",
+      "components_core_shell",
+      "components_doctorprofile",
+      "components_icon",
+      "components_icon_icon",
+      "components_login",
+      "components_login_choices",
+      "components_login_login",
+      "components_login_loginintro",
+      "components_misc",
+      "components_misc_notifications",
+      "components_patient",
+      "components_patient_dashboard",
+      "components_patient_doctorcard",
+      "components_patient_healthstats",
+      "components_patient_medicationlist",
+      "components_patient_specialists",
+      "components_prescription",
+      "dashboard_page",
+      "dashboard_page_page",
+      "new_page",
+      "new_page_page",
+      "notifications_page",
+      "notifications_page_page",
+      "specialists_page",
+      "specialists_page_page"
+    ],
+    "1": [
+      "doctors_route",
+      "doctors_route_get",
+      "id_route",
+      "id_route_get",
+      "lib_auth",
+      "lib_auth_createtoken",
+      "lib_auth_getsession",
+      "lib_auth_requirerole",
+      "lib_auth_secret",
+      "lib_auth_session",
+      "lib_prisma",
+      "lib_prisma_prisma",
+      "login_route",
+      "login_route_demos",
+      "login_route_post",
+      "login_route_schema",
+      "me_route",
+      "me_route_get",
+      "notifications_route",
+      "notifications_route_get",
+      "prescription_chat_route",
+      "prescription_chat_route_fallback",
+      "prescription_chat_route_post",
+      "read_all_route",
+      "read_all_route_patch"
+    ],
+    "2": [
+      "package",
+      "package_devdependencies",
+      "package_devdependencies_tsx",
+      "package_devdependencies_types_node",
+      "package_devdependencies_types_react",
+      "package_devdependencies_types_react_dom",
+      "package_devdependencies_typescript",
+      "package_devdependencies_vitest",
+      "package_name",
+      "package_prisma",
+      "package_prisma_seed",
+      "package_private",
+      "package_scripts",
+      "package_scripts_build",
+      "package_scripts_db_generate",
+      "package_scripts_db_push",
+      "package_scripts_db_seed",
+      "package_scripts_dev",
+      "package_scripts_setup",
+      "package_scripts_start",
+      "package_scripts_test",
+      "package_version"
+    ],
+    "3": [
+      "tsconfig",
+      "tsconfig_compileroptions",
+      "tsconfig_compileroptions_allowjs",
+      "tsconfig_compileroptions_esmoduleinterop",
+      "tsconfig_compileroptions_incremental",
+      "tsconfig_compileroptions_isolatedmodules",
+      "tsconfig_compileroptions_jsx",
+      "tsconfig_compileroptions_lib",
+      "tsconfig_compileroptions_module",
+      "tsconfig_compileroptions_moduleresolution",
+      "tsconfig_compileroptions_noemit",
+      "tsconfig_compileroptions_paths",
+      "tsconfig_compileroptions_plugins",
+      "tsconfig_compileroptions_resolvejsonmodule",
+      "tsconfig_compileroptions_skiplibcheck",
+      "tsconfig_compileroptions_strict",
+      "tsconfig_compileroptions_target",
+      "tsconfig_exclude",
+      "tsconfig_include",
+      "tsconfig_paths"
+    ],
+    "4": [
+      "tsconfig_original",
+      "tsconfig_original_compileroptions",
+      "tsconfig_original_compileroptions_allowjs",
+      "tsconfig_original_compileroptions_esmoduleinterop",
+      "tsconfig_original_compileroptions_incremental",
+      "tsconfig_original_compileroptions_isolatedmodules",
+      "tsconfig_original_compileroptions_jsx",
+      "tsconfig_original_compileroptions_lib",
+      "tsconfig_original_compileroptions_module",
+      "tsconfig_original_compileroptions_moduleresolution",
+      "tsconfig_original_compileroptions_noemit",
+      "tsconfig_original_compileroptions_paths",
+      "tsconfig_original_compileroptions_plugins",
+      "tsconfig_original_compileroptions_resolvejsonmodule",
+      "tsconfig_original_compileroptions_skiplibcheck",
+      "tsconfig_original_compileroptions_strict",
+      "tsconfig_original_compileroptions_target",
+      "tsconfig_original_exclude",
+      "tsconfig_original_include",
+      "tsconfig_original_paths"
+    ],
+    "5": [
+      "app_api_auth_login_route_local_txt",
+      "app_api_auth_login_route_prisma_txt",
+      "lib_prisma_eager_txt",
+      "lib_prisma_original_txt",
+      "role_selection_login_html",
+      "sanctuary_concept_doctor",
+      "sanctuary_concept_patient",
+      "sanctuary_concept_pharmacy",
+      "sanctuary_fullstack_agent_prompt_md"
+    ],
+    "6": [
+      "components_misc_register",
+      "doctor_page",
+      "doctor_page_page",
+      "patient_page",
+      "patient_page_page",
+      "pharmacy_page",
+      "pharmacy_page_page",
+      "register_page",
+      "register_page_page"
+    ],
+    "7": [
+      "package_dependencies",
+      "package_dependencies_anthropic_ai_sdk",
+      "package_dependencies_bcryptjs",
+      "package_dependencies_jose",
+      "package_dependencies_next",
+      "package_dependencies_prisma_client",
+      "package_dependencies_react",
+      "package_dependencies_react_dom",
+      "package_dependencies_zod"
+    ],
+    "8": [
+      "components_pharmacy",
+      "components_pharmacy_orders",
+      "components_pharmacy_pharmacy",
+      "operations_page",
+      "operations_page_page"
+    ],
+    "9": [
+      "app_layout",
+      "app_layout_metadata",
+      "app_layout_rootlayout"
+    ],
+    "10": [
+      "app_prescriptions_id_page_tsx_id_page",
+      "app_prescriptions_id_page_tsx_id_page_page",
+      "components_prescription_prescription"
+    ],
+    "11": [
+      "app_specialists_id_page_tsx_id_page",
+      "app_specialists_id_page_tsx_id_page_page",
+      "components_doctorprofile_doctorprofile"
+    ],
+    "12": [
+      "appointments_page",
+      "appointments_page_page",
+      "components_clinical_appointments"
+    ],
+    "13": [
+      "components_misc_profile",
+      "profile_page",
+      "profile_page_page"
+    ],
+    "14": [
+      "prisma_seed",
+      "prisma_seed_db",
+      "prisma_seed_main"
+    ],
+    "15": [
+      "logout_route",
+      "logout_route_post"
+    ],
+    "16": [
+      "components_test2"
+    ],
+    "17": [
+      "next_config"
+    ],
+    "18": [
+      "next_env_d"
+    ]
+  },
+  "cohesion": {
+    "0": 0.10952380952380952,
+    "1": 0.14333333333333334,
+    "2": 0.09523809523809523,
+    "3": 0.1,
+    "4": 0.1,
+    "5": 0.2222222222222222,
+    "6": 0.2222222222222222,
+    "7": 0.2222222222222222,
+    "8": 0.5,
+    "9": 0.6666666666666666,
+    "10": 0.6666666666666666,
+    "11": 0.6666666666666666,
+    "12": 0.6666666666666666,
+    "13": 0.6666666666666666,
+    "14": 0.6666666666666666,
+    "15": 1.0,
+    "16": 1.0,
+    "17": 1.0,
+    "18": 1.0
+  },
+  "gods": [
+    {
+      "id": "tsconfig_compileroptions",
+      "label": "compilerOptions",
+      "degree": 16
+    },
+    {
+      "id": "tsconfig_original_compileroptions",
+      "label": "compilerOptions",
+      "degree": 16
+    },
+    {
+      "id": "lib_auth_getsession",
+      "label": "getSession()",
+      "degree": 10
+    },
+    {
+      "id": "components_icon_icon",
+      "label": "Icon()",
+      "degree": 9
+    },
+    {
+      "id": "package_scripts",
+      "label": "scripts",
+      "degree": 9
+    },
+    {
+      "id": "components_core_shell",
+      "label": "Shell()",
+      "degree": 7
+    },
+    {
+      "id": "lib_prisma_prisma",
+      "label": "prisma",
+      "degree": 6
+    },
+    {
+      "id": "components_core_meds",
+      "label": "meds",
+      "degree": 5
+    },
+    {
+      "id": "components_misc_register",
+      "label": "Register()",
+      "degree": 5
+    },
+    {
+      "id": "sanctuary_fullstack_agent_prompt_md",
+      "label": "Sanctuary Full-Stack Agent Prompt",
+      "degree": 4
+    }
+  ],
+  "surprises": [
+    {
+      "source": "GET()",
+      "target": "getSession()",
+      "source_files": [
+        "app/api/auth/me/route.ts",
+        "lib/auth.ts"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "connects across different repos/directories; peripheral node `GET()` unexpectedly reaches hub `getSession()`"
+    },
+    {
+      "source": "PATCH()",
+      "target": "getSession()",
+      "source_files": [
+        "app/api/notifications/read-all/route.ts",
+        "lib/auth.ts"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "connects across different repos/directories; peripheral node `PATCH()` unexpectedly reaches hub `getSession()`"
+    },
+    {
+      "source": "GET()",
+      "target": "getSession()",
+      "source_files": [
+        "app/api/notifications/route.ts",
+        "lib/auth.ts"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "connects across different repos/directories; peripheral node `GET()` unexpectedly reaches hub `getSession()`"
+    },
+    {
+      "source": "Auth Login Route (Local/Demo)",
+      "target": "Role Selection Login",
+      "source_files": [
+        "app/api/auth/login/route.local.txt",
+        "role_selection_login.html"
+      ],
+      "confidence": "INFERRED",
+      "relation": "implements",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories"
+    },
+    {
+      "source": "Auth Login Route (Prisma/DB)",
+      "target": "Role Selection Login",
+      "source_files": [
+        "app/api/auth/login/route.prisma.txt",
+        "role_selection_login.html"
+      ],
+      "confidence": "INFERRED",
+      "relation": "implements",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories"
+    }
+  ],
+  "tokens": {
+    "input": 10667,
+    "output": 1239
+  }
+}

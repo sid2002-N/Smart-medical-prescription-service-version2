@@ -1,0 +1,6 @@
+import {NextResponse} from "next/server";
+import {z} from "zod";
+import {createToken} from "@/lib/auth";
+const schema=z.object({email:z.string().email(),password:z.string().min(8),role:z.enum(["PATIENT","DOCTOR","PHARMACY"])});
+const demos={PATIENT:{email:"sarah@demo.com",name:"Sarah Jenkins"},DOCTOR:{email:"dr.rodriguez@demo.com",name:"Dr. Elena Rodriguez"},PHARMACY:{email:"cvs.west@demo.com",name:"Maya Thompson"}};
+export async function POST(req:Request){const parsed=schema.safeParse(await req.json());if(!parsed.success)return NextResponse.json({error:"Check your sign-in details."},{status:400});const {email,password,role}=parsed.data,account=demos[role];if(email.toLowerCase()!==account.email||password!=="demo1234")return NextResponse.json({error:"Email, password, or role is incorrect."},{status:401});const id=`demo-${role.toLowerCase()}`,token=await createToken({sub:id,email,role});const res=NextResponse.json({user:{id,email,role,name:account.name}});res.cookies.set("sanctuary_session",token,{httpOnly:true,sameSite:"lax",secure:process.env.NODE_ENV==="production",path:"/",maxAge:604800});return res}

@@ -1,0 +1,188 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  PATIENT
+  DOCTOR
+  PHARMACY
+  ADMIN
+}
+
+enum AppointmentStatus {
+  PENDING
+  CONFIRMED
+  IN_PROGRESS
+  COMPLETED
+  CANCELLED
+}
+
+enum PrescriptionStatus {
+  DRAFT
+  SENT_TO_PHARMACY
+  PROCESSING
+  READY_FOR_PICKUP
+  DISPENSED
+  CANCELLED
+}
+
+enum OrderStatus {
+  INCOMING
+  VERIFIED
+  DISPENSING
+  READY
+  COMPLETED
+}
+
+model User {
+  id           String         @id @default(cuid())
+  email        String         @unique
+  passwordHash String
+  role         Role
+  isVerified   Boolean        @default(true)
+  fullName     String
+  avatarUrl    String?
+  phone        String?
+  createdAt    DateTime       @default(now())
+  patient      Patient?
+  doctor       Doctor?
+  pharmacy     Pharmacy?
+  notifications Notification[]
+}
+
+model Patient {
+  id                String         @id @default(cuid())
+  userId            String         @unique
+  user              User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  dateOfBirth       DateTime?
+  gender            String?
+  bloodType         String?
+  allergies         String         @default("[]")
+  chronicConditions String         @default("[]")
+  insuranceProvider String?
+  appointments      Appointment[]
+  prescriptions     Prescription[]
+  records           MedicalRecord[]
+}
+
+model Doctor {
+  id             String         @id @default(cuid())
+  userId         String         @unique
+  user           User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  licenseNumber  String         @unique
+  hospital       String
+  specialty      String
+  yearsExperience Int           @default(0)
+  summary        String?
+  rating         Float          @default(4.8)
+  reviewCount    Int            @default(0)
+  fee            Int            @default(150)
+  appointments   Appointment[]
+  prescriptions  Prescription[]
+}
+
+model Pharmacy {
+  id            String          @id @default(cuid())
+  userId        String          @unique
+  user          User            @relation(fields: [userId], references: [id], onDelete: Cascade)
+  licenseNumber String          @unique
+  name          String
+  address       String
+  city          String
+  inventory     Inventory[]
+  orders        PharmacyOrder[]
+}
+
+model Appointment {
+  id          String            @id @default(cuid())
+  patientId   String
+  doctorId    String
+  patient     Patient           @relation(fields: [patientId], references: [id], onDelete: Cascade)
+  doctor      Doctor            @relation(fields: [doctorId], references: [id], onDelete: Cascade)
+  scheduledAt DateTime
+  status      AppointmentStatus @default(PENDING)
+  type        String
+  notes       String?
+  createdAt   DateTime          @default(now())
+}
+
+model Prescription {
+  id         String             @id @default(cuid())
+  patientId  String
+  doctorId   String
+  pharmacyId String?
+  patient    Patient            @relation(fields: [patientId], references: [id])
+  doctor     Doctor             @relation(fields: [doctorId], references: [id])
+  status     PrescriptionStatus @default(DRAFT)
+  diagnosis  String?
+  notes      String?
+  issuedAt   DateTime           @default(now())
+  items      PrescriptionItem[]
+  order      PharmacyOrder?
+}
+
+model PrescriptionItem {
+  id                     String       @id @default(cuid())
+  prescriptionId         String
+  prescription           Prescription @relation(fields: [prescriptionId], references: [id], onDelete: Cascade)
+  medicationName         String
+  dosage                 String
+  form                   String
+  frequency              String
+  duration               String
+  refills                Int          @default(0)
+  instructions           String?
+  foodInteractions       String?
+  missedDoseInstructions String?
+}
+
+model MedicalRecord {
+  id        String   @id @default(cuid())
+  patientId String
+  patient   Patient  @relation(fields: [patientId], references: [id], onDelete: Cascade)
+  type      String
+  title     String
+  date      DateTime
+  notes     String?
+}
+
+model Inventory {
+  id             String    @id @default(cuid())
+  pharmacyId     String
+  pharmacy       Pharmacy  @relation(fields: [pharmacyId], references: [id], onDelete: Cascade)
+  medicationName String
+  stock          Int
+  unit           String
+  batchNumber    String?
+  expiresAt      DateTime?
+  reorderLevel   Int       @default(10)
+  updatedAt      DateTime  @default(now())
+}
+
+model PharmacyOrder {
+  id             String       @id @default(cuid())
+  prescriptionId String       @unique
+  pharmacyId     String
+  prescription   Prescription @relation(fields: [prescriptionId], references: [id])
+  pharmacy       Pharmacy     @relation(fields: [pharmacyId], references: [id])
+  status         OrderStatus  @default(INCOMING)
+  binNumber      String?
+  createdAt      DateTime     @default(now())
+  updatedAt      DateTime     @default(now())
+}
+
+model Notification {
+  id        String   @id @default(cuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  type      String
+  title     String
+  message   String
+  isRead    Boolean  @default(false)
+  createdAt DateTime @default(now())
+}

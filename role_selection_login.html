@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sanctuary | Secure Login</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-container": "#2c797d",
+                        "surface-dim": "#d8dadb",
+                        "tertiary-container": "#0074b3",
+                        "on-tertiary": "#ffffff",
+                        "primary": "#016064",
+                        "tertiary": "#005b8e",
+                        "secondary-fixed-dim": "#55d7ed",
+                        "outline": "#6e797a",
+                        "tertiary-fixed-dim": "#96ccff",
+                        "surface": "#f8fafb",
+                        "inverse-surface": "#2e3132",
+                        "tertiary-fixed": "#cee5ff",
+                        "on-tertiary-fixed": "#001d32",
+                        "surface-bright": "#f8fafb",
+                        "on-surface": "#191c1d",
+                        "background": "#f8fafb",
+                        "on-primary-fixed": "#002021",
+                        "error-container": "#ffdad6",
+                        "surface-container-high": "#e6e8e9",
+                        "on-error": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-container": "#006774",
+                        "secondary-container": "#69e8fe",
+                        "on-tertiary-fixed-variant": "#004a75",
+                        "on-surface-variant": "#3e494a",
+                        "on-secondary-fixed": "#001f24",
+                        "surface-variant": "#e1e3e4",
+                        "on-primary": "#ffffff",
+                        "secondary": "#006876",
+                        "inverse-on-surface": "#eff1f2",
+                        "on-secondary-fixed-variant": "#004e59",
+                        "on-error-container": "#93000a",
+                        "inverse-primary": "#8ad3d7",
+                        "surface-tint": "#14696d",
+                        "surface-container": "#eceeef",
+                        "primary-fixed-dim": "#8ad3d7",
+                        "on-primary-fixed-variant": "#004f53",
+                        "primary-fixed": "#a6eff3",
+                        "on-background": "#191c1d",
+                        "surface-container-highest": "#e1e3e4",
+                        "secondary-fixed": "#9eefff",
+                        "surface-container-low": "#f2f4f5",
+                        "on-primary-container": "#cafcff",
+                        "error": "#ba1a1a",
+                        "on-tertiary-container": "#ecf4ff",
+                        "outline-variant": "#bdc9ca",
+                        "on-secondary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "3xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+        }
+        .bg-gradient-primary {
+            background: linear-gradient(135deg, #016064 0%, #2c797d 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface min-h-screen flex flex-col items-center justify-center p-6 sm:p-12">
+<!-- Top Navigation Suppression: Not rendered per "Destination Rule" -->
+<main class="w-full max-w-5xl grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<!-- Left Branding Section -->
+<div class="lg:col-span-5 space-y-8">
+<header class="space-y-4">
+<div class="inline-flex items-center gap-3">
+<div class="w-12 h-12 rounded-2xl bg-gradient-primary flex items-center justify-center shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-white text-3xl" data-icon="health_and_safety">health_and_safety</span>
+</div>
+<span class="font-headline font-extrabold text-3xl tracking-tighter text-primary">Sanctuary</span>
+</div>
+<h1 class="font-headline font-extrabold text-4xl lg:text-5xl text-on-surface tracking-tight leading-tight">
+                    Your digital <span class="text-primary">sanctuary</span> for care.
+                </h1>
+<p class="text-on-surface-variant text-lg leading-relaxed max-w-md">
+                    Experience healthcare with editorial precision and clinical serenity. Access your records, prescriptions, and care team in one secure space.
+                </p>
+</header>
+<div class="relative rounded-3xl overflow-hidden aspect-[4/3] shadow-2xl">
+<img alt="Modern clean medical facility" class="absolute inset-0 w-full h-full object-cover" data-alt="Modern minimalist doctor's office with soft natural lighting, frosted glass dividers, and lush indoor plants for a calming medical atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3Kv9i-_xHYGr0TgIaF7FLut0t_3g4ZDoTIVUvbMZl39R2tKk4ElFKwcbIEaAaixY01XTaUm8CpXnmgBZoPMmHhhr2corW5w-RS34LZ_tjKP8LOrNgS8r64Ie55hV8kRaU6Gz9bHxaKdRdz17QM8AyA_ZOeu-nzy5puK4HeHPOWwkz92Sw68LxPvYqzUf0ZwV9xj7etRQyqwfve_Kn2jquQsieSFHaAErCNtViDdUqJaldIuG9nYObiaRtRWYVKQgy6LOt-sC5HnA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent"></div>
+<div class="absolute bottom-6 left-6 right-6 p-6 glass-card rounded-2xl border border-white/20">
+<p class="text-sm font-semibold text-primary uppercase tracking-widest mb-1">New Update</p>
+<p class="text-on-surface font-headline font-bold text-lg">Integrated pharmacy delivery now available in your region.</p>
+</div>
+</div>
+</div>
+<!-- Right Content Section: Role Selection & Login -->
+<div class="lg:col-span-7 space-y-8">
+<section class="space-y-6">
+<h2 class="font-headline font-bold text-2xl text-on-surface">Choose your role</h2>
+<!-- Role Selector Cards (Bento-style layout) -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+<!-- Patient Role -->
+<button class="group flex flex-col items-start p-6 rounded-3xl bg-surface-container-lowest transition-all hover:bg-teal-50 active:scale-95 border border-transparent hover:border-primary/10 shadow-sm">
+<div class="w-10 h-10 rounded-xl bg-teal-50 text-primary flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+</div>
+<span class="font-headline font-bold text-on-surface">Patient</span>
+<span class="text-xs text-on-surface-variant mt-1 text-left">Manage my health journey</span>
+</button>
+<!-- Doctor Role (Featured State) -->
+<button class="group flex flex-col items-start p-6 rounded-3xl bg-surface-container-lowest transition-all ring-2 ring-primary bg-teal-50 shadow-lg shadow-primary/5 active:scale-95">
+<div class="w-10 h-10 rounded-xl bg-primary text-white flex items-center justify-center mb-4">
+<span class="material-symbols-outlined" data-icon="medical_services">medical_services</span>
+</div>
+<span class="font-headline font-bold text-on-surface">Doctor</span>
+<span class="text-xs text-on-surface-variant mt-1 text-left">Clinical care &amp; records</span>
+</button>
+<!-- Pharmacy Role -->
+<button class="group flex flex-col items-start p-6 rounded-3xl bg-surface-container-lowest transition-all hover:bg-teal-50 active:scale-95 border border-transparent hover:border-primary/10 shadow-sm">
+<div class="w-10 h-10 rounded-xl bg-teal-50 text-primary flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined" data-icon="medication">medication</span>
+</div>
+<span class="font-headline font-bold text-on-surface">Pharmacy</span>
+<span class="text-xs text-on-surface-variant mt-1 text-left">Order fulfillment hub</span>
+</button>
+</div>
+</section>
+<!-- Login Form Container -->
+<div class="bg-surface-container-lowest p-8 sm:p-10 rounded-[2.5rem] shadow-xl shadow-slate-200/50">
+<form class="space-y-6">
+<div class="space-y-2">
+<label class="block text-sm font-semibold text-on-surface-variant ml-1">Email Address</label>
+<input class="w-full px-5 py-4 rounded-xl bg-surface-container-highest border-none focus:ring-2 focus:ring-primary/20 focus:bg-surface-container-lowest transition-all text-on-surface placeholder:text-outline-variant" placeholder="dr.smith@sanctuary.com" type="email"/>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between items-center ml-1">
+<label class="block text-sm font-semibold text-on-surface-variant">Password</label>
+<a class="text-xs font-bold text-primary hover:underline" href="#">Forgot password?</a>
+</div>
+<div class="relative">
+<input class="w-full px-5 py-4 rounded-xl bg-surface-container-highest border-none focus:ring-2 focus:ring-primary/20 focus:bg-surface-container-lowest transition-all text-on-surface" placeholder="••••••••••••" type="password"/>
+<button class="absolute right-4 top-1/2 -translate-y-1/2 text-outline hover:text-primary" type="button">
+<span class="material-symbols-outlined text-xl" data-icon="visibility">visibility</span>
+</button>
+</div>
+</div>
+<div class="flex items-center gap-3 ml-1">
+<input class="w-5 h-5 rounded border-outline-variant text-primary focus:ring-primary/20" id="remember" type="checkbox"/>
+<label class="text-sm font-medium text-on-surface-variant" for="remember">Keep me securely logged in</label>
+</div>
+<div class="pt-4 space-y-4">
+<button class="w-full py-4 bg-gradient-primary text-white font-headline font-bold text-lg rounded-2xl shadow-lg shadow-primary/20 hover:shadow-xl hover:scale-[1.02] active:scale-95 transition-all" type="submit">
+                            Sign in to Sanctuary
+                        </button>
+<div class="relative flex items-center py-4">
+<div class="flex-grow border-t border-surface-container-highest"></div>
+<span class="flex-shrink mx-4 text-xs font-semibold text-outline-variant uppercase tracking-widest">or continue with</span>
+<div class="flex-grow border-t border-surface-container-highest"></div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<button class="flex items-center justify-center gap-2 py-3 px-4 border border-outline-variant/30 rounded-xl hover:bg-surface-container transition-colors" type="button">
+<img alt="Google" class="w-5 h-5" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqqs_fjwxiqMTuZXTPH-Vf8bB9Q1HdLWjogwrHWeUaAjsLAHQWU1_g7PX5ERWTA-FbEXWHTZOgWMGU4o6s1B5A2BZQoaB18R-UJ5BDQ0FXcJrvS_lDmrfx8xh2I-A_WiabdzDk0dLL5rKi5Dno-ZNqoEmpuOYUSnWZaPU5ju4oaGGg2ot4Tv9F7RDnNAeASd-7xyRx92_WShgo89j8zTFvUdd9Lnt1DRHVm_CDdMlTeT29xmc0nDMqezBMjN9w7fjpqQwYjSLth6Y"/>
+<span class="text-sm font-bold">Google</span>
+</button>
+<button class="flex items-center justify-center gap-2 py-3 px-4 border border-outline-variant/30 rounded-xl hover:bg-surface-container transition-colors" type="button">
+<span class="material-symbols-outlined text-lg" data-icon="fingerprint">fingerprint</span>
+<span class="text-sm font-bold">Biometric</span>
+</button>
+</div>
+</div>
+</form>
+<footer class="mt-8 pt-8 border-t border-surface-container-low text-center">
+<p class="text-on-surface-variant">
+                        New to the sanctuary? 
+                        <a class="text-primary font-bold hover:underline" href="#">Create an account</a>
+</p>
+</footer>
+</div>
+<!-- Contextual Note -->
+<div class="flex items-center justify-center gap-2 text-outline-variant">
+<span class="material-symbols-outlined text-sm" data-icon="lock" data-weight="fill" style="font-variation-settings: 'FILL' 1;">lock</span>
+<span class="text-xs font-medium tracking-wide">HIPAA Compliant &amp; End-to-End Encrypted Environment</span>
+</div>
+</div>
+</main>
+<!-- BottomNavBar Suppression: Suppressed for Transactional screen -->
+</body></html>

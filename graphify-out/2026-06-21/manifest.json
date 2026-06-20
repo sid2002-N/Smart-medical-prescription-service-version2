@@ -1,0 +1,207 @@
+{
+  "app/api/ai/prescription-chat/route.ts": {
+    "mtime": 1781985441.3478122,
+    "ast_hash": "39a11c34edc061e907023424b7c10203",
+    "semantic_hash": "39a11c34edc061e907023424b7c10203"
+  },
+  "app/api/auth/login/route.ts": {
+    "mtime": 1781986379.3690827,
+    "ast_hash": "11ffc215aa7bc60a139109cda20ec1b0",
+    "semantic_hash": "11ffc215aa7bc60a139109cda20ec1b0"
+  },
+  "app/api/auth/logout/route.ts": {
+    "mtime": 1781985412.233634,
+    "ast_hash": "2848c739b7ebd06c17f27a4f256ba181",
+    "semantic_hash": "2848c739b7ebd06c17f27a4f256ba181"
+  },
+  "app/api/auth/me/route.ts": {
+    "mtime": 1781985412.2350557,
+    "ast_hash": "1ded75bf5655c97e0a6ba034e0526809",
+    "semantic_hash": "1ded75bf5655c97e0a6ba034e0526809"
+  },
+  "app/api/doctors/[id]/route.ts": {
+    "mtime": 1781985441.3502004,
+    "ast_hash": "e1ec14ccb23abe0a7290bcc7bb7b92a8",
+    "semantic_hash": "e1ec14ccb23abe0a7290bcc7bb7b92a8"
+  },
+  "app/api/doctors/route.ts": {
+    "mtime": 1781985441.3488173,
+    "ast_hash": "00a4d5525dd81baa4c5bb1ebba60d533",
+    "semantic_hash": "00a4d5525dd81baa4c5bb1ebba60d533"
+  },
+  "app/api/notifications/read-all/route.ts": {
+    "mtime": 1781985441.353248,
+    "ast_hash": "6136600958a28f1c18acae65b8193d89",
+    "semantic_hash": "6136600958a28f1c18acae65b8193d89"
+  },
+  "app/api/notifications/route.ts": {
+    "mtime": 1781985441.35121,
+    "ast_hash": "59541dc357baa360c98d14e5626b6418",
+    "semantic_hash": "59541dc357baa360c98d14e5626b6418"
+  },
+  "app/dashboard/page.tsx": {
+    "mtime": 1781985385.1103673,
+    "ast_hash": "6b3a9b9bae3c111cea49334f4c164553",
+    "semantic_hash": "6b3a9b9bae3c111cea49334f4c164553"
+  },
+  "app/doctor/appointments/page.tsx": {
+    "mtime": 1781985385.125715,
+    "ast_hash": "d035567829c48e173a0e4542c4c71aac",
+    "semantic_hash": "d035567829c48e173a0e4542c4c71aac"
+  },
+  "app/doctor/prescriptions/new/page.tsx": {
+    "mtime": 1781985385.1281874,
+    "ast_hash": "33019ee8ac619a88e8c3888aada126c8",
+    "semantic_hash": "33019ee8ac619a88e8c3888aada126c8"
+  },
+  "app/layout.tsx": {
+    "mtime": 1781984629.6760283,
+    "ast_hash": "63710d7fef59568bb5e6f7535c72c3c2",
+    "semantic_hash": "63710d7fef59568bb5e6f7535c72c3c2"
+  },
+  "app/notifications/page.tsx": {
+    "mtime": 1781985385.1187778,
+    "ast_hash": "d7db03420ca5562ed3441444458ca153",
+    "semantic_hash": "d7db03420ca5562ed3441444458ca153"
+  },
+  "app/page.tsx": {
+    "mtime": 1781985385.1093693,
+    "ast_hash": "f827c0b1c030eab346d4bec979238aa5",
+    "semantic_hash": "f827c0b1c030eab346d4bec979238aa5"
+  },
+  "app/pharmacy/operations/page.tsx": {
+    "mtime": 1781985385.1301956,
+    "ast_hash": "df9c6556024ea175c4028a73a429c57f",
+    "semantic_hash": "df9c6556024ea175c4028a73a429c57f"
+  },
+  "app/prescriptions/[id]/page.tsx": {
+    "mtime": 1781985385.1157773,
+    "ast_hash": "8ea00b9731786db399213dc9fd5d8849",
+    "semantic_hash": "8ea00b9731786db399213dc9fd5d8849"
+  },
+  "app/profile/page.tsx": {
+    "mtime": 1781985385.1167817,
+    "ast_hash": "6e8521d95f4d6889d42fd00c23b7f593",
+    "semantic_hash": "6e8521d95f4d6889d42fd00c23b7f593"
+  },
+  "app/register/doctor/page.tsx": {
+    "mtime": 1781985385.12268,
+    "ast_hash": "8681a3ff37df37bf69413c112fadb8d7",
+    "semantic_hash": "8681a3ff37df37bf69413c112fadb8d7"
+  },
+  "app/register/page.tsx": {
+    "mtime": 1781985385.1197772,
+    "ast_hash": "8681a3ff37df37bf69413c112fadb8d7",
+    "semantic_hash": "8681a3ff37df37bf69413c112fadb8d7"
+  },
+  "app/register/patient/page.tsx": {
+    "mtime": 1781985385.12123,
+    "ast_hash": "8681a3ff37df37bf69413c112fadb8d7",
+    "semantic_hash": "8681a3ff37df37bf69413c112fadb8d7"
+  },
+  "app/register/pharmacy/page.tsx": {
+    "mtime": 1781985385.1246967,
+    "ast_hash": "8681a3ff37df37bf69413c112fadb8d7",
+    "semantic_hash": "8681a3ff37df37bf69413c112fadb8d7"
+  },
+  "app/specialists/[id]/page.tsx": {
+    "mtime": 1781985385.1137784,
+    "ast_hash": "161aa3a1b0aee0cbe4de76c4dc164bcd",
+    "semantic_hash": "161aa3a1b0aee0cbe4de76c4dc164bcd"
+  },
+  "app/specialists/page.tsx": {
+    "mtime": 1781985385.1127815,
+    "ast_hash": "8ef6df317152e8f7136cb96d03b803af",
+    "semantic_hash": "8ef6df317152e8f7136cb96d03b803af"
+  },
+  "components/Clinical.tsx": {
+    "mtime": 1781985306.5357926,
+    "ast_hash": "ed38c04e194dd6dcebab955ba0e44784",
+    "semantic_hash": "ed38c04e194dd6dcebab955ba0e44784"
+  },
+  "components/Core.tsx": {
+    "mtime": 1781984902.8053772,
+    "ast_hash": "b9e3a6023a44fafb9b6ebf10924e993c",
+    "semantic_hash": "b9e3a6023a44fafb9b6ebf10924e993c"
+  },
+  "components/DoctorProfile.tsx": {
+    "mtime": 1781985252.3740942,
+    "ast_hash": "e817065e2eba59f3d9ec41da6d671106",
+    "semantic_hash": "e817065e2eba59f3d9ec41da6d671106"
+  },
+  "components/Icon.tsx": {
+    "mtime": 1781984629.677029,
+    "ast_hash": "1db7eaa322e26d19b69da4238899fb7a",
+    "semantic_hash": "1db7eaa322e26d19b69da4238899fb7a"
+  },
+  "components/Login.tsx": {
+    "mtime": 1781985164.2219062,
+    "ast_hash": "6d28342eec7687f4d74112a0e7a9be88",
+    "semantic_hash": "6d28342eec7687f4d74112a0e7a9be88"
+  },
+  "components/Misc.tsx": {
+    "mtime": 1781985354.558787,
+    "ast_hash": "54e5856b0c9f899b6236935e8951dea1",
+    "semantic_hash": "54e5856b0c9f899b6236935e8951dea1"
+  },
+  "components/Patient.tsx": {
+    "mtime": 1781985189.1553595,
+    "ast_hash": "a42c661ec2f4ba2c33ffe0dd12dde409",
+    "semantic_hash": "a42c661ec2f4ba2c33ffe0dd12dde409"
+  },
+  "components/Pharmacy.tsx": {
+    "mtime": 1781985326.352723,
+    "ast_hash": "b1f7a825dc553cfa1ce73e70e5387153",
+    "semantic_hash": "b1f7a825dc553cfa1ce73e70e5387153"
+  },
+  "components/Prescription.tsx": {
+    "mtime": 1781985273.507684,
+    "ast_hash": "a3f32a5a2e35d4b0ff1d9525b71d0a51",
+    "semantic_hash": "a3f32a5a2e35d4b0ff1d9525b71d0a51"
+  },
+  "components/Test2.tsx": {
+    "mtime": 1781985142.646353,
+    "ast_hash": "c03c76e87033e735a331e0a82fdb8ca6",
+    "semantic_hash": "c03c76e87033e735a331e0a82fdb8ca6"
+  },
+  "lib/auth.ts": {
+    "mtime": 1781985412.2283156,
+    "ast_hash": "6a14c3ff86e273dc2952886348ccc385",
+    "semantic_hash": "6a14c3ff86e273dc2952886348ccc385"
+  },
+  "lib/prisma.ts": {
+    "mtime": 1781985981.7272573,
+    "ast_hash": "5ef1611504d06ab2d5df3ec6d2e0fbe3",
+    "semantic_hash": "5ef1611504d06ab2d5df3ec6d2e0fbe3"
+  },
+  "next-env.d.ts": {
+    "mtime": 1781985842.5497224,
+    "ast_hash": "ba64ff7d54714a8f64db89b1003207d8",
+    "semantic_hash": "ba64ff7d54714a8f64db89b1003207d8"
+  },
+  "next.config.ts": {
+    "mtime": 1781984442.0223916,
+    "ast_hash": "e5cc6e9c04f565eed447db2494ec37df",
+    "semantic_hash": "e5cc6e9c04f565eed447db2494ec37df"
+  },
+  "package.json": {
+    "mtime": 1781984442.0140755,
+    "ast_hash": "4296e680817b09db6c687abcfaf9bed8",
+    "semantic_hash": "4296e680817b09db6c687abcfaf9bed8"
+  },
+  "prisma/seed.ts": {
+    "mtime": 1781984532.6668496,
+    "ast_hash": "635b256926e02c010d285c4a326d8dfd",
+    "semantic_hash": "635b256926e02c010d285c4a326d8dfd"
+  },
+  "tsconfig.json": {
+    "mtime": 1781985932.625169,
+    "ast_hash": "6d06c6f481e0c7039f059924555a8a7b",
+    "semantic_hash": "6d06c6f481e0c7039f059924555a8a7b"
+  },
+  "tsconfig.original.json": {
+    "mtime": 1781985842.4884298,
+    "ast_hash": "ff512348946132dddbe14a99bba2904b",
+    "semantic_hash": "ff512348946132dddbe14a99bba2904b"
+  }
+}

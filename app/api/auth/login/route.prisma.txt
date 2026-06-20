@@ -1,0 +1,7 @@
+import {NextResponse} from "next/server";
+import bcrypt from "bcryptjs";
+import {z} from "zod";
+import {prisma} from "@/lib/prisma";
+import {createToken} from "@/lib/auth";
+const schema=z.object({email:z.string().email(),password:z.string().min(8),role:z.enum(["PATIENT","DOCTOR","PHARMACY"])});
+export async function POST(req:Request){const parsed=schema.safeParse(await req.json());if(!parsed.success)return NextResponse.json({error:"Check your sign-in details."},{status:400});const user=await prisma.user.findUnique({where:{email:parsed.data.email.toLowerCase()}});if(!user||user.role!==parsed.data.role||!await bcrypt.compare(parsed.data.password,user.passwordHash))return NextResponse.json({error:"Email, password, or role is incorrect."},{status:401});const token=await createToken({sub:user.id,email:user.email,role:user.role});const res=NextResponse.json({user:{id:user.id,email:user.email,role:user.role,name:user.fullName}});res.cookies.set("sanctuary_session",token,{httpOnly:true,sameSite:"lax",secure:process.env.NODE_ENV==="production",path:"/",maxAge:604800});return res}

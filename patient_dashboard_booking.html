@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-container": "#0074b3",
+                    "secondary-fixed": "#9eefff",
+                    "on-error-container": "#93000a",
+                    "tertiary-fixed": "#cee5ff",
+                    "primary-fixed-dim": "#8ad3d7",
+                    "error-container": "#ffdad6",
+                    "surface-tint": "#14696d",
+                    "secondary-fixed-dim": "#55d7ed",
+                    "on-tertiary-fixed-variant": "#004a75",
+                    "on-secondary": "#ffffff",
+                    "surface-container-low": "#f2f4f5",
+                    "primary-fixed": "#a6eff3",
+                    "on-secondary-container": "#006774",
+                    "on-surface": "#191c1d",
+                    "secondary-container": "#69e8fe",
+                    "surface-variant": "#e1e3e4",
+                    "on-primary-fixed": "#002021",
+                    "on-tertiary-container": "#ecf4ff",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-fixed-dim": "#96ccff",
+                    "on-error": "#ffffff",
+                    "on-surface-variant": "#3e494a",
+                    "primary-container": "#2c797d",
+                    "outline": "#6e797a",
+                    "on-primary-fixed-variant": "#004f53",
+                    "on-secondary-fixed": "#001f24",
+                    "primary": "#016064",
+                    "tertiary": "#005b8e",
+                    "surface-container-high": "#e6e8e9",
+                    "inverse-on-surface": "#eff1f2",
+                    "on-primary-container": "#cafcff",
+                    "on-secondary-fixed-variant": "#004e59",
+                    "secondary": "#006876",
+                    "surface-bright": "#f8fafb",
+                    "outline-variant": "#bdc9ca",
+                    "surface": "#f8fafb",
+                    "inverse-surface": "#2e3132",
+                    "surface-container": "#eceeef",
+                    "surface-dim": "#d8dadb",
+                    "on-tertiary-fixed": "#001d32",
+                    "on-tertiary": "#ffffff",
+                    "background": "#f8fafb",
+                    "error": "#ba1a1a",
+                    "inverse-primary": "#8ad3d7",
+                    "on-background": "#191c1d",
+                    "surface-container-highest": "#e1e3e4",
+                    "on-primary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Manrope', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-[0px_20px_40px_rgba(0,32,33,0.06)]">
+<div class="flex justify-between items-center w-full px-6 py-4 max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="Professional headshot of a friendly young woman with a warm smile, soft natural lighting, neutral studio background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWZYye75XfOiJ6WslQo7qFTn1aXRS-wuXExSoMqtmv7Hc3WglbViMjSB0lhr1VroYrlhRc6pnPX_WXN6u1r1Wfes07uNZBregY6QZH2RQGSYr76AHJTL9gmndBoe06UO_k1_aCMi6o-HVDuf_IzFYg6aJrffyiE14aTak7bz6dRnA7cuazCo1AulPuhm7p9Sde0NxHUCi1yP-TvFdayNa3KfLRo98yl2cB50zfZfhCHpPy4Gc7JT5TS3FBmC9u6tenbeSmxOASFA0"/>
+</div>
+<span class="text-[#007B83] font-black italic font-headline text-2xl tracking-tight">Sanctuary</span>
+</div>
+<div class="flex items-center gap-2">
+<button class="p-2 rounded-full hover:bg-slate-100/50 transition-colors active:scale-90">
+<span class="material-symbols-outlined text-slate-500">notifications</span>
+</button>
+</div>
+</div>
+</header>
+<main class="pt-24 px-6 max-w-screen-2xl mx-auto space-y-10">
+<!-- Welcome Hero Section -->
+<section class="mt-4">
+<h1 class="text-on-surface font-headline font-bold text-4xl tracking-tight leading-tight">Good morning, Sarah.</h1>
+<p class="text-on-surface-variant font-body text-lg mt-2">Your health journey is looking bright today.</p>
+</section>
+<!-- Bento Grid: Main Dashboard -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Your Next Appointment (Featured Card) -->
+<div class="md:col-span-8 bg-surface-container-lowest rounded-[2rem] p-8 shadow-[0px_20px_40px_rgba(0,32,33,0.06)] flex flex-col justify-between relative overflow-hidden group">
+<div class="relative z-10">
+<div class="flex items-center gap-2 mb-6">
+<span class="px-4 py-1.5 bg-primary/10 text-primary font-label text-xs font-bold rounded-full uppercase tracking-widest">Upcoming</span>
+</div>
+<h2 class="text-on-surface font-headline font-bold text-3xl mb-2">Your Next Appointment</h2>
+<p class="text-on-surface-variant text-lg max-w-md">General Check-up with Dr. Aris Thorne in 2 days.</p>
+<div class="mt-8 flex flex-wrap gap-4">
+<div class="flex items-center gap-3 bg-surface-container-low px-5 py-3 rounded-2xl">
+<span class="material-symbols-outlined text-primary">calendar_today</span>
+<div>
+<p class="text-[10px] uppercase font-bold text-outline tracking-wider">Date</p>
+<p class="text-on-surface font-semibold">Oct 24, 2023</p>
+</div>
+</div>
+<div class="flex items-center gap-3 bg-surface-container-low px-5 py-3 rounded-2xl">
+<span class="material-symbols-outlined text-primary">schedule</span>
+<div>
+<p class="text-[10px] uppercase font-bold text-outline tracking-wider">Time</p>
+<p class="text-on-surface font-semibold">09:30 AM</p>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-10 relative z-10">
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary px-8 py-4 rounded-2xl font-bold flex items-center gap-3 hover:shadow-lg active:scale-95 transition-all">
+<span>View Details</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+<!-- Abstract background shape -->
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary/5 rounded-full -mr-20 -mt-20 blur-3xl"></div>
+</div>
+<!-- Vital Stats / Quick Actions -->
+<div class="md:col-span-4 space-y-6">
+<div class="bg-tertiary-fixed rounded-[2rem] p-6 flex items-center justify-between">
+<div>
+<p class="text-on-tertiary-fixed-variant font-label text-xs font-bold uppercase tracking-widest">Active Meds</p>
+<h3 class="text-on-tertiary-fixed text-2xl font-headline font-bold mt-1">4 Prescriptions</h3>
+</div>
+<span class="material-symbols-outlined text-on-tertiary-fixed-variant text-4xl">prescriptions</span>
+</div>
+<div class="bg-surface-container-lowest rounded-[2rem] p-6 shadow-sm">
+<p class="text-outline font-label text-xs font-bold uppercase tracking-widest mb-4">Daily Goal</p>
+<div class="flex items-center gap-4">
+<div class="relative w-16 h-16">
+<svg class="w-full h-full" viewbox="0 0 36 36">
+<path class="stroke-surface-container-high" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke-width="3"></path>
+<path class="stroke-primary" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke-dasharray="75, 100" stroke-linecap="round" stroke-width="3"></path>
+</svg>
+<span class="absolute inset-0 flex items-center justify-center text-xs font-bold text-primary">75%</span>
+</div>
+<div>
+<p class="text-on-surface font-semibold text-sm">Mindfulness</p>
+<p class="text-on-surface-variant text-xs">15 / 20 mins completed</p>
+</div>
+</div>
+</div>
+<div class="bg-secondary-container rounded-[2rem] p-6 flex items-center justify-between">
+<div>
+<p class="text-on-secondary-container font-label text-xs font-bold uppercase tracking-widest">Health Score</p>
+<h3 class="text-on-secondary-container text-2xl font-headline font-bold mt-1">Excellent</h3>
+</div>
+<span class="material-symbols-outlined text-on-secondary-container text-4xl">verified_user</span>
+</div>
+</div>
+</div>
+<!-- Find a Doctor Section -->
+<section class="space-y-6">
+<div class="flex items-end justify-between">
+<div>
+<h2 class="text-on-surface font-headline font-bold text-3xl">Find a Doctor</h2>
+<p class="text-on-surface-variant mt-1">Book a consultation with our world-class specialists.</p>
+</div>
+<button class="text-primary font-bold flex items-center gap-1 hover:underline">
+                    View All <span class="material-symbols-outlined text-sm">open_in_new</span>
+</button>
+</div>
+<!-- Search Bar -->
+<div class="bg-surface-container-highest rounded-2xl p-2 flex items-center gap-2 max-w-2xl">
+<div class="flex-1 flex items-center gap-3 px-4">
+<span class="material-symbols-outlined text-outline">search</span>
+<input class="bg-transparent border-none focus:ring-0 w-full text-on-surface placeholder:text-outline py-3" placeholder="Search by specialty, name, or condition..." type="text"/>
+</div>
+<button class="bg-primary text-on-primary px-6 py-3 rounded-xl font-bold active:scale-95 transition-transform">Search</button>
+</div>
+<!-- Specialty Chips -->
+<div class="flex gap-3 overflow-x-auto pb-2 scrollbar-hide">
+<button class="whitespace-nowrap px-6 py-3 rounded-full bg-primary text-on-primary font-bold text-sm shadow-md">All Specialists</button>
+<button class="whitespace-nowrap px-6 py-3 rounded-full bg-surface-container-lowest text-on-surface-variant font-semibold text-sm hover:bg-surface-container-high transition-colors">Cardiology</button>
+<button class="whitespace-nowrap px-6 py-3 rounded-full bg-surface-container-lowest text-on-surface-variant font-semibold text-sm hover:bg-surface-container-high transition-colors">Neurology</button>
+<button class="whitespace-nowrap px-6 py-3 rounded-full bg-surface-container-lowest text-on-surface-variant font-semibold text-sm hover:bg-surface-container-high transition-colors">Pediatrics</button>
+<button class="whitespace-nowrap px-6 py-3 rounded-full bg-surface-container-lowest text-on-surface-variant font-semibold text-sm hover:bg-surface-container-high transition-colors">Dermatology</button>
+<button class="whitespace-nowrap px-6 py-3 rounded-full bg-surface-container-lowest text-on-surface-variant font-semibold text-sm hover:bg-surface-container-high transition-colors">Psychiatry</button>
+</div>
+<!-- Recommended Specialists Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Doctor Card 1 -->
+<div class="bg-surface-container-lowest rounded-[2rem] p-6 shadow-sm hover:shadow-xl transition-all group">
+<div class="flex items-start justify-between mb-6">
+<div class="w-20 h-20 rounded-2xl overflow-hidden shadow-inner">
+<img alt="Dr. James Wilson" class="w-full h-full object-cover" data-alt="Close-up of a professional male doctor in a white coat with a stethoscope, bright clinic background, modern lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuATVIfqgU0hf84XIfh0uQ7CKdm6Y5vGTg-PpZgQQTKsZyOAi6JoB-jjkS1_NKhBma4fH7vJ_8qXSibBTf59dzPipm507Ii9jV6HwHuolQlteehdGeiyQQRUApZCb_jRoPNhzYDdsQ6x46lTs-OWbFwAs41QNBEwk1zpzzJXSYbdwhV7VccxpK3TgRrUrqGpHB1Fhp2T0moPoRiQpoWfa7s6jeYR1myMemXnJTLPls0yrKr4Ub8crPSj4SDTJyKI6_lVaZsRJfRkIcU"/>
+</div>
+<div class="flex items-center gap-1 bg-tertiary-fixed text-on-tertiary-fixed px-3 py-1 rounded-full text-xs font-bold">
+<span class="material-symbols-outlined text-[14px]" data-weight="fill">star</span>
+<span>4.9</span>
+</div>
+</div>
+<h3 class="text-on-surface font-headline font-bold text-xl">Dr. James Wilson</h3>
+<p class="text-primary font-semibold text-sm">Senior Cardiologist</p>
+<p class="text-on-surface-variant text-xs mt-2 line-clamp-2">12 years of experience in cardiovascular surgery and preventative care.</p>
+<div class="mt-6 flex items-center justify-between border-t border-surface-container pt-4">
+<div class="text-on-surface font-bold text-lg">$120<span class="text-outline text-xs font-normal"> / visit</span></div>
+<button class="bg-surface-container-low hover:bg-primary hover:text-on-primary text-primary px-5 py-2.5 rounded-xl font-bold transition-all active:scale-95 text-sm">Book Now</button>
+</div>
+</div>
+<!-- Doctor Card 2 -->
+<div class="bg-surface-container-lowest rounded-[2rem] p-6 shadow-sm hover:shadow-xl transition-all group">
+<div class="flex items-start justify-between mb-6">
+<div class="w-20 h-20 rounded-2xl overflow-hidden shadow-inner">
+<img alt="Dr. Elena Rodriguez" class="w-full h-full object-cover" data-alt="Professional female physician with glasses and a warm expression, modern hospital office setting, natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7uglF8ZTStue_pHA1-m-IkMbhqilzbCuI95RNQTPzZdHLkNMuQowpUhgYZwrKVqc6YtwuYDNiPZEHAgfwe6H2NeOxWoNvCSRtOFdyeTx3QkPjnm0YxVe4l5_no-8ZTh-8Eq8E5l4KCdEuXlmqiuQhPvyLU9RGUxoLck7EfOEP9DxgsI7WynxWxNVK3TQHQZq-Kfz5vZkXGY0OS0gl0wnZN2yOlKWyciV1qMZoMTWwICDX4VtPHGDobdsaHgeOMNwraVFdQcMa94s"/>
+</div>
+<div class="flex items-center gap-1 bg-tertiary-fixed text-on-tertiary-fixed px-3 py-1 rounded-full text-xs font-bold">
+<span class="material-symbols-outlined text-[14px]" data-weight="fill">star</span>
+<span>5.0</span>
+</div>
+</div>
+<h3 class="text-on-surface font-headline font-bold text-xl">Dr. Elena Rodriguez</h3>
+<p class="text-primary font-semibold text-sm">Neurologist</p>
+<p class="text-on-surface-variant text-xs mt-2 line-clamp-2">Specializing in chronic pain management and cognitive therapy.</p>
+<div class="mt-6 flex items-center justify-between border-t border-surface-container pt-4">
+<div class="text-on-surface font-bold text-lg">$150<span class="text-outline text-xs font-normal"> / visit</span></div>
+<button class="bg-surface-container-low hover:bg-primary hover:text-on-primary text-primary px-5 py-2.5 rounded-xl font-bold transition-all active:scale-95 text-sm">Book Now</button>
+</div>
+</div>
+<!-- Doctor Card 3 -->
+<div class="bg-surface-container-lowest rounded-[2rem] p-6 shadow-sm hover:shadow-xl transition-all group">
+<div class="flex items-start justify-between mb-6">
+<div class="w-20 h-20 rounded-2xl overflow-hidden shadow-inner">
+<img alt="Dr. Michael Chen" class="w-full h-full object-cover" data-alt="Smiling male doctor in a minimalist clinic environment, professional attire, soft diffused lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-32ecz0NHQ0pl6AOrf8rYQNl8NAzQNgkSQJBVzG4lDduCBeijv6pBqhUjbVu2uN4MnzEDv8-JjLXtcXGo9ImKn338fzmHjso9zbDYgIkYsYybCpOrt-IVCMXyKZKVmJyj3hLr9b7ED5P1ulKkn85hCaHi4oiN4dOS_swlviid4y97nE8oHANDih9LCXYjTddWvRCXNGgxSgzQzUBAZi9RUMreO3y1RTpxk1DFehNfnNkwW4NPSeAeSIc82s6cCW4ytywoj_te6IQ"/>
+</div>
+<div class="flex items-center gap-1 bg-tertiary-fixed text-on-tertiary-fixed px-3 py-1 rounded-full text-xs font-bold">
+<span class="material-symbols-outlined text-[14px]" data-weight="fill">star</span>
+<span>4.8</span>
+</div>
+</div>
+<h3 class="text-on-surface font-headline font-bold text-xl">Dr. Michael Chen</h3>
+<p class="text-primary font-semibold text-sm">Dermatologist</p>
+<p class="text-on-surface-variant text-xs mt-2 line-clamp-2">Expert in clinical dermatology and advanced skin treatment protocols.</p>
+<div class="mt-6 flex items-center justify-between border-t border-surface-container pt-4">
+<div class="text-on-surface font-bold text-lg">$95<span class="text-outline text-xs font-normal"> / visit</span></div>
+<button class="bg-surface-container-low hover:bg-primary hover:text-on-primary text-primary px-5 py-2.5 rounded-xl font-bold transition-all active:scale-95 text-sm">Book Now</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Booking & Calendar Section -->
+<section class="bg-surface-container-low rounded-[2.5rem] p-10 overflow-hidden relative">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div class="relative z-10">
+<h2 class="text-on-surface font-headline font-bold text-4xl leading-tight">Ready to book?</h2>
+<p class="text-on-surface-variant text-lg mt-4 max-w-md">Schedule your next visit in seconds with our simplified calendar system. Choose a date that works for you.</p>
+<div class="mt-10 space-y-4">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-white flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined">flash_on</span>
+</div>
+<p class="font-semibold text-on-surface">Instant confirmation</p>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-white flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined">event_repeat</span>
+</div>
+<p class="font-semibold text-on-surface">Flexible rescheduling</p>
+</div>
+</div>
+<button class="mt-10 bg-primary text-on-primary text-xl font-bold px-10 py-5 rounded-2xl shadow-xl hover:shadow-2xl active:scale-95 transition-all">
+                        Quick Book Now
+                    </button>
+</div>
+<div class="bg-surface-container-lowest rounded-3xl p-8 shadow-2xl relative z-10">
+<div class="flex items-center justify-between mb-8">
+<h3 class="font-headline font-bold text-xl">October 2023</h3>
+<div class="flex gap-2">
+<button class="p-2 rounded-lg hover:bg-surface-container transition-colors"><span class="material-symbols-outlined">chevron_left</span></button>
+<button class="p-2 rounded-lg hover:bg-surface-container transition-colors"><span class="material-symbols-outlined">chevron_right</span></button>
+</div>
+</div>
+<div class="grid grid-cols-7 gap-2 text-center text-xs font-bold text-outline uppercase mb-4">
+<div>Su</div><div>Mo</div><div>Tu</div><div>We</div><div>Th</div><div>Fr</div><div>Sa</div>
+</div>
+<div class="grid grid-cols-7 gap-2">
+<!-- Simplified Calendar Grid -->
+<div class="aspect-square flex items-center justify-center text-sm font-medium rounded-xl hover:bg-surface-container transition-colors cursor-pointer text-outline/50">24</div>
+<div class="aspect-square flex items-center justify-center text-sm font-medium rounded-xl hover:bg-surface-container transition-colors cursor-pointer text-outline/50">25</div>
+<div class="aspect-square flex items-center justify-center text-sm font-medium rounded-xl hover:bg-surface-container transition-colors cursor-pointer text-outline/50">26</div>
+<div class="aspect-square flex items-center justify-center text-sm font-medium rounded-xl hover:bg-surface-container transition-colors cursor-pointer text-outline/50">27</div>
+<div class="aspect-square flex items-center justify-center text-sm font-medium rounded-xl hover:bg-surface-container transition-colors cursor-pointer text-outline/50">28</div>
+<div class="aspect-square flex items-center justify-center text-sm font-medium rounded-xl hover:bg-surface-container transition-colors cursor-pointer text-outline/50">29</div>
+<div class="aspect-square flex items-center justify-center text-sm font-medium rounded-xl hover:bg-surface-container transition-colors cursor-pointer text-outline/50">30</div>
+<div class="aspect-square flex items-center justify-center text-sm font-medium rounded-xl hover:bg-surface-container transition-colors cursor-pointer">1</div>
+<div class="aspect-square flex items-center justify-center text-sm font-medium rounded-xl hover:bg-surface-container transition-colors cursor-pointer">2</div>
+<div class="aspect-square flex items-center justify-center text-sm font-medium rounded-xl hover:bg-surface-container transition-colors cursor-pointer">3</div>
+<div class="aspect-square flex items-center justify-center text-sm font-medium rounded-xl hover:bg-surface-container transition-colors cursor-pointer">4</div>
+<div class="aspect-square flex items-center justify-center text-sm font-medium rounded-xl hover:bg-surface-container transition-colors cursor-pointer">5</div>
+<div class="aspect-square flex items-center justify-center text-sm font-medium rounded-xl hover:bg-surface-container transition-colors cursor-pointer">6</div>
+<div class="aspect-square flex items-center justify-center text-sm font-medium rounded-xl hover:bg-surface-container transition-colors cursor-pointer">7</div>
+<div class="aspect-square flex items-center justify-center text-sm font-medium rounded-xl bg-primary text-on-primary font-bold shadow-lg">8</div>
+<div class="aspect-square flex items-center justify-center text-sm font-medium rounded-xl hover:bg-surface-container transition-colors cursor-pointer">9</div>
+<div class="aspect-square flex items-center justify-center text-sm font-medium rounded-xl hover:bg-surface-container transition-colors cursor-pointer">10</div>
+<div class="aspect-square flex items-center justify-center text-sm font-medium rounded-xl hover:bg-surface-container transition-colors cursor-pointer">11</div>
+<div class="aspect-square flex items-center justify-center text-sm font-medium rounded-xl hover:bg-surface-container transition-colors cursor-pointer">12</div>
+<div class="aspect-square flex items-center justify-center text-sm font-medium rounded-xl hover:bg-surface-container transition-colors cursor-pointer">13</div>
+<div class="aspect-square flex items-center justify-center text-sm font-medium rounded-xl hover:bg-surface-container transition-colors cursor-pointer">14</div>
+</div>
+<div class="mt-8">
+<p class="text-xs font-bold text-outline uppercase tracking-wider mb-3">Available Times</p>
+<div class="flex gap-2 overflow-x-auto pb-2">
+<button class="bg-surface-container text-on-surface px-4 py-2 rounded-lg text-sm font-semibold hover:bg-primary hover:text-on-primary transition-all">09:00</button>
+<button class="bg-primary text-on-primary px-4 py-2 rounded-lg text-sm font-bold shadow-md">11:30</button>
+<button class="bg-surface-container text-on-surface px-4 py-2 rounded-lg text-sm font-semibold hover:bg-primary hover:text-on-primary transition-all">14:00</button>
+<button class="bg-surface-container text-on-surface px-4 py-2 rounded-lg text-sm font-semibold hover:bg-primary hover:text-on-primary transition-all">16:30</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Background Decorative Blur -->
+<div class="absolute bottom-0 left-0 w-96 h-96 bg-primary/10 rounded-full blur-3xl -ml-20 -mb-20"></div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md shadow-2xl rounded-t-[24px]">
+<a class="flex flex-col items-center justify-center text-[#007B83] bg-[#007B83]/10 rounded-2xl px-5 py-2 duration-200 active:scale-95" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home_health</span>
+<span class="font-['Inter'] text-[11px] font-semibold tracking-wide uppercase mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 hover:text-[#007B83] transition-all duration-200 active:scale-95" href="#">
+<span class="material-symbols-outlined">calendar_month</span>
+<span class="font-['Inter'] text-[11px] font-semibold tracking-wide uppercase mt-1">Schedule</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 hover:text-[#007B83] transition-all duration-200 active:scale-95" href="#">
+<span class="material-symbols-outlined">prescriptions</span>
+<span class="font-['Inter'] text-[11px] font-semibold tracking-wide uppercase mt-1">Meds</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 hover:text-[#007B83] transition-all duration-200 active:scale-95" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-['Inter'] text-[11px] font-semibold tracking-wide uppercase mt-1">Profile</span>
+</a>
+</nav>
+</body></html>
